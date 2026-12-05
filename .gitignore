@@ -1,0 +1,19 @@
+# Virtual environment (never upload, it is huge and rebuildable)
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (never upload datasets; keep only instructions to get them)
+data/
+
+# Secrets and editor files
+.env
+.vscode/
+
+# Windows
+Thumbs.db
