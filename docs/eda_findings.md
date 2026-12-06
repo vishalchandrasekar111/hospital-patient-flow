@@ -26,3 +26,11 @@ Data: inpatient_arrivals.csv, 12,636 rows, 2031-03-01 to 2031-12-31, SYNTHETIC.
 - Hourly forecasting has real structure and is worth modelling.
 - Surge detection must be tested with simulated surges, clearly labelled as simulated.
 - Ward-shortage prediction is out of scope: no capacity or occupancy data.
+
+## Daily baselines (time-based split)
+- Split: train 2031-03-01 to 08-31 (184 days), valid September (30 days), test October to December (92 days).
+- Test results: train_mean MAE 5.25, RMSE 6.60, WAPE 13.2%.
+- yesterday: MAE 7.54. same_weekday_last_week: MAE 6.35. moving_avg_7: MAE 5.26.
+- train_mean is the baseline to beat. Nothing beat it on test.
+- Noise floor for daily totals is about MAE 5.1, so large gains would indicate leakage.
+- Validation has only 30 days, so differences there are not reliable.
