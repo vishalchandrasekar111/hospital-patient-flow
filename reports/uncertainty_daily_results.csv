@@ -1,0 +1,7 @@
+level_pct,split,predicted_arrivals,lower,upper,width,days_covered,days,coverage_pct
+80,valid,42.01,34,50,16,25,30,83.33
+80,test,42.01,34,50,16,77,92,83.7
+90,valid,42.01,32,53,21,29,30,96.67
+90,test,42.01,32,53,21,84,92,91.3
+95,valid,42.01,30,55,25,30,30,100.0
+95,test,42.01,30,55,25,85,92,92.39
