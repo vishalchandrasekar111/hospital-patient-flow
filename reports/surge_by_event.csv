@@ -1,0 +1,97 @@
+split,method,type,magnitude,duration_hours,events,detected,event_rate,delay_hours
+development,CUSUM,gradual,2,4,20,8,0.4,3.25
+development,CUSUM,gradual,3,6,20,18,0.9,4.5
+development,CUSUM,gradual,4,8,20,20,1.0,4.25
+development,CUSUM,gradual,6,12,20,20,1.0,3.5
+development,CUSUM,spike,1,1,20,0,0.0,
+development,CUSUM,spike,3,1,20,10,0.5,1.0
+development,CUSUM,spike,6,1,20,17,0.85,1.0
+development,CUSUM,spike,10,1,20,20,1.0,1.0
+development,CUSUM,sustained,1,3,20,4,0.2,2.25
+development,CUSUM,sustained,2,6,20,20,1.0,2.55
+development,CUSUM,sustained,3,4,20,20,1.0,1.9
+development,CUSUM,sustained,5,8,20,20,1.0,1.2
+development,Poisson bound,gradual,2,4,20,6,0.3,3.5
+development,Poisson bound,gradual,3,6,20,14,0.7,4.5
+development,Poisson bound,gradual,4,8,20,19,0.95,4.7894736842105265
+development,Poisson bound,gradual,6,12,20,20,1.0,4.45
+development,Poisson bound,spike,1,1,20,1,0.05,1.0
+development,Poisson bound,spike,3,1,20,9,0.45,1.0
+development,Poisson bound,spike,6,1,20,20,1.0,1.0
+development,Poisson bound,spike,10,1,20,20,1.0,1.0
+development,Poisson bound,sustained,1,3,20,0,0.0,
+development,Poisson bound,sustained,2,6,20,18,0.9,2.5555555555555554
+development,Poisson bound,sustained,3,4,20,18,0.9,1.5555555555555556
+development,Poisson bound,sustained,5,8,20,20,1.0,1.15
+development,Poisson tail,gradual,2,4,20,6,0.3,3.5
+development,Poisson tail,gradual,3,6,20,14,0.7,4.5
+development,Poisson tail,gradual,4,8,20,19,0.95,4.7894736842105265
+development,Poisson tail,gradual,6,12,20,20,1.0,4.45
+development,Poisson tail,spike,1,1,20,1,0.05,1.0
+development,Poisson tail,spike,3,1,20,9,0.45,1.0
+development,Poisson tail,spike,6,1,20,20,1.0,1.0
+development,Poisson tail,spike,10,1,20,20,1.0,1.0
+development,Poisson tail,sustained,1,3,20,0,0.0,
+development,Poisson tail,sustained,2,6,20,18,0.9,2.5555555555555554
+development,Poisson tail,sustained,3,4,20,18,0.9,1.5555555555555556
+development,Poisson tail,sustained,5,8,20,20,1.0,1.15
+development,Residual,gradual,2,4,20,8,0.4,3.0
+development,Residual,gradual,3,6,20,15,0.75,4.333333333333333
+development,Residual,gradual,4,8,20,19,0.95,4.473684210526316
+development,Residual,gradual,6,12,20,20,1.0,4.15
+development,Residual,spike,1,1,20,4,0.2,1.0
+development,Residual,spike,3,1,20,13,0.65,1.0
+development,Residual,spike,6,1,20,20,1.0,1.0
+development,Residual,spike,10,1,20,20,1.0,1.0
+development,Residual,sustained,1,3,20,0,0.0,
+development,Residual,sustained,2,6,20,19,0.95,2.5789473684210527
+development,Residual,sustained,3,4,20,18,0.9,1.5555555555555556
+development,Residual,sustained,5,8,20,20,1.0,1.15
+validation,CUSUM,gradual,2,4,20,11,0.55,3.1818181818181817
+validation,CUSUM,gradual,3,6,20,20,1.0,3.7
+validation,CUSUM,gradual,4,8,20,20,1.0,3.9
+validation,CUSUM,gradual,6,12,20,20,1.0,3.6
+validation,CUSUM,spike,1,1,20,1,0.05,1.0
+validation,CUSUM,spike,3,1,20,8,0.4,1.0
+validation,CUSUM,spike,6,1,20,13,0.65,1.0
+validation,CUSUM,spike,10,1,20,20,1.0,1.0
+validation,CUSUM,sustained,1,3,20,5,0.25,2.2
+validation,CUSUM,sustained,2,6,20,19,0.95,2.8947368421052633
+validation,CUSUM,sustained,3,4,20,19,0.95,1.8421052631578947
+validation,CUSUM,sustained,5,8,20,20,1.0,1.5
+validation,Poisson bound,gradual,2,4,20,5,0.25,2.4
+validation,Poisson bound,gradual,3,6,20,16,0.8,4.0
+validation,Poisson bound,gradual,4,8,20,20,1.0,4.65
+validation,Poisson bound,gradual,6,12,20,20,1.0,4.0
+validation,Poisson bound,spike,1,1,20,0,0.0,
+validation,Poisson bound,spike,3,1,20,7,0.35,1.0
+validation,Poisson bound,spike,6,1,20,18,0.9,1.0
+validation,Poisson bound,spike,10,1,20,20,1.0,1.0
+validation,Poisson bound,sustained,1,3,20,0,0.0,
+validation,Poisson bound,sustained,2,6,20,16,0.8,2.5
+validation,Poisson bound,sustained,3,4,20,17,0.85,1.8235294117647058
+validation,Poisson bound,sustained,5,8,20,20,1.0,1.2
+validation,Poisson tail,gradual,2,4,20,5,0.25,2.4
+validation,Poisson tail,gradual,3,6,20,16,0.8,4.0
+validation,Poisson tail,gradual,4,8,20,20,1.0,4.65
+validation,Poisson tail,gradual,6,12,20,20,1.0,4.0
+validation,Poisson tail,spike,1,1,20,0,0.0,
+validation,Poisson tail,spike,3,1,20,7,0.35,1.0
+validation,Poisson tail,spike,6,1,20,18,0.9,1.0
+validation,Poisson tail,spike,10,1,20,20,1.0,1.0
+validation,Poisson tail,sustained,1,3,20,0,0.0,
+validation,Poisson tail,sustained,2,6,20,16,0.8,2.5
+validation,Poisson tail,sustained,3,4,20,17,0.85,1.8235294117647058
+validation,Poisson tail,sustained,5,8,20,20,1.0,1.2
+validation,Residual,gradual,2,4,20,6,0.3,2.3333333333333335
+validation,Residual,gradual,3,6,20,17,0.85,3.7058823529411766
+validation,Residual,gradual,4,8,20,20,1.0,4.45
+validation,Residual,gradual,6,12,20,20,1.0,3.75
+validation,Residual,spike,1,1,20,0,0.0,
+validation,Residual,spike,3,1,20,11,0.55,1.0
+validation,Residual,spike,6,1,20,18,0.9,1.0
+validation,Residual,spike,10,1,20,20,1.0,1.0
+validation,Residual,sustained,1,3,20,2,0.1,2.0
+validation,Residual,sustained,2,6,20,19,0.95,2.0526315789473686
+validation,Residual,sustained,3,4,20,17,0.85,1.7058823529411764
+validation,Residual,sustained,5,8,20,20,1.0,1.2

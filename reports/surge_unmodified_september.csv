@@ -1,0 +1,5 @@
+method,threshold,alerts,alerts_per_day
+CUSUM,3.0,12,0.4
+Residual,2.5,15,0.5
+Poisson bound,0.95,7,0.23333333333333334
+Poisson tail,0.025,7,0.23333333333333334

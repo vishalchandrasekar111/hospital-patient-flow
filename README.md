@@ -3,7 +3,7 @@
 Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
 
 ## Status
-Phase 12 is complete. The project includes daily and hourly forecasts for totals and specialties, hourly ML comparisons and prediction intervals at 80%, 90% and 95%.
+Phase 13 is complete. The project includes daily and hourly forecasts for totals and specialties, hourly ML comparisons, prediction intervals and simulated hourly surge detection.
 
 Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses information available through the previous day. The seven-day moving average achieved the lowest validation mean absolute error (4.586 arrivals per day). The training mean of 42.01 arrivals per day serves as the simple reference and Poisson baseline.
 
@@ -32,6 +32,10 @@ Linear regression with all 20 features led the initial comparison with validatio
 **Uncertainty.** Adaptive Poisson intervals achieved the lowest September mean interval scores for hourly totals and pooled specialties at all three levels. The fixed daily Poisson reference remains competitive. High coverage in sparse groups often reflects frequent zero counts. September was previously examined and these findings await final evaluation.
 
 [Methods and results](docs/adaptive_uncertainty.md) · [Calibration](reports/adaptive_calibration.csv) · [Validation intervals](reports/adaptive_validation_intervals.csv) · [Metrics](reports/adaptive_interval_metrics.csv) · [Forecast chart](reports/figures/adaptive_interval_forecasts.png)
+
+**Simulated surge detection.** After an hour closes, the recommended experimental rule flags counts above the adaptive 95% Poisson upper bound. It detected 159 of 240 injected September events and averaged 0.217 alerts per day outside injected events. CUSUM detected 176 events with 0.382 such alerts per day. These results describe simulations on synthetic data. There are no verified real-world surge labels.
+
+[Simulation design and findings](docs/surge_detection.md) · [Detector results](reports/surge_summary.csv) · [Event breakdown](reports/surge_by_event.csv) · [Example](reports/figures/surge_example.png)
 
 ## Data
 - Source: UCL PatientFlow synthetic dataset (https://github.com/UCL-CORU/patientflow)
@@ -70,6 +74,7 @@ Run these commands from the project root with the virtual environment active.
     python scripts/tune_hourly_models.py
     python scripts/forecast_specialty.py
     python scripts/uncertainty_adaptive.py
+    python scripts/surge_detection.py
 
 The uncertainty script prints coverage and writes a CSV and a PNG under `reports/`. It estimates the Poisson rate on training days and evaluates the same intervals on validation and test days.
 
@@ -84,3 +89,5 @@ The tuning script uses only March–August for ranking. It then reads September 
 The specialty script reads the raw inpatient arrivals and reuses the hourly timeline. It checks the daily and hourly totals and writes four CSVs and three charts. The forecasts use training data and completed observations available at each forecast time.
 
 The adaptive uncertainty script reuses specialty aggregation, calibrates on June–August forecasts and evaluates September only. It writes three CSVs and four charts separately from the original daily uncertainty report.
+
+The surge script creates separate simulated copies in Git-ignored `data/simulated/`, writes eight CSV reports and generates three charts. It calibrates thresholds on June–August forecasts before evaluating September. Alerts describe completed hours.

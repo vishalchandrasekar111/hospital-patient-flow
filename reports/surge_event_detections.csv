@@ -1,0 +1,1921 @@
+event_id,method,detected,first_alert,delay_hours
+development-01-01,CUSUM,True,2031-06-03 23:00:00,1.0
+development-01-02,CUSUM,True,2031-06-04 23:00:00,3.0
+development-01-03,CUSUM,False,,
+development-01-04,CUSUM,True,2031-06-13 21:00:00,1.0
+development-01-05,CUSUM,False,,
+development-01-06,CUSUM,False,,
+development-01-07,CUSUM,True,2031-06-25 15:00:00,4.0
+development-01-08,CUSUM,True,2031-07-25 13:00:00,5.0
+development-01-09,CUSUM,False,,
+development-01-10,CUSUM,True,2031-07-31 03:00:00,3.0
+development-01-11,CUSUM,True,2031-08-18 17:00:00,4.0
+development-01-12,CUSUM,False,,
+development-01-01,Residual,True,2031-06-03 23:00:00,1.0
+development-01-02,Residual,True,2031-06-04 23:00:00,3.0
+development-01-03,Residual,False,,
+development-01-04,Residual,True,2031-06-13 21:00:00,1.0
+development-01-05,Residual,False,,
+development-01-06,Residual,False,,
+development-01-07,Residual,False,,
+development-01-08,Residual,True,2031-07-25 13:00:00,5.0
+development-01-09,Residual,True,2031-07-29 11:00:00,1.0
+development-01-10,Residual,True,2031-07-31 03:00:00,3.0
+development-01-11,Residual,True,2031-08-18 17:00:00,4.0
+development-01-12,Residual,True,2031-08-22 16:00:00,1.0
+development-01-01,Poisson bound,True,2031-06-03 23:00:00,1.0
+development-01-02,Poisson bound,True,2031-06-04 23:00:00,3.0
+development-01-03,Poisson bound,False,,
+development-01-04,Poisson bound,True,2031-06-13 21:00:00,1.0
+development-01-05,Poisson bound,False,,
+development-01-06,Poisson bound,False,,
+development-01-07,Poisson bound,False,,
+development-01-08,Poisson bound,True,2031-07-25 13:00:00,5.0
+development-01-09,Poisson bound,True,2031-07-29 11:00:00,1.0
+development-01-10,Poisson bound,True,2031-07-31 05:00:00,5.0
+development-01-11,Poisson bound,True,2031-08-18 17:00:00,4.0
+development-01-12,Poisson bound,True,2031-08-22 16:00:00,1.0
+development-01-01,Poisson tail,True,2031-06-03 23:00:00,1.0
+development-01-02,Poisson tail,True,2031-06-04 23:00:00,3.0
+development-01-03,Poisson tail,False,,
+development-01-04,Poisson tail,True,2031-06-13 21:00:00,1.0
+development-01-05,Poisson tail,False,,
+development-01-06,Poisson tail,False,,
+development-01-07,Poisson tail,False,,
+development-01-08,Poisson tail,True,2031-07-25 13:00:00,5.0
+development-01-09,Poisson tail,True,2031-07-29 11:00:00,1.0
+development-01-10,Poisson tail,True,2031-07-31 05:00:00,5.0
+development-01-11,Poisson tail,True,2031-08-18 17:00:00,4.0
+development-01-12,Poisson tail,True,2031-08-22 16:00:00,1.0
+development-02-01,CUSUM,True,2031-06-06 01:00:00,4.0
+development-02-02,CUSUM,False,,
+development-02-03,CUSUM,False,,
+development-02-04,CUSUM,True,2031-06-18 04:00:00,2.0
+development-02-05,CUSUM,True,2031-06-21 06:00:00,1.0
+development-02-06,CUSUM,True,2031-06-23 22:00:00,6.0
+development-02-07,CUSUM,True,2031-06-26 03:00:00,1.0
+development-02-08,CUSUM,True,2031-06-28 08:00:00,1.0
+development-02-09,CUSUM,True,2031-07-12 08:00:00,1.0
+development-02-10,CUSUM,True,2031-07-25 16:00:00,5.0
+development-02-11,CUSUM,False,,
+development-02-12,CUSUM,True,2031-08-06 05:00:00,1.0
+development-02-01,Residual,True,2031-06-06 01:00:00,4.0
+development-02-02,Residual,False,,
+development-02-03,Residual,False,,
+development-02-04,Residual,True,2031-06-18 03:00:00,1.0
+development-02-05,Residual,True,2031-06-21 06:00:00,1.0
+development-02-06,Residual,True,2031-06-23 22:00:00,6.0
+development-02-07,Residual,True,2031-06-26 03:00:00,1.0
+development-02-08,Residual,True,2031-06-28 08:00:00,1.0
+development-02-09,Residual,True,2031-07-12 08:00:00,1.0
+development-02-10,Residual,True,2031-07-25 18:00:00,7.0
+development-02-11,Residual,False,,
+development-02-12,Residual,True,2031-08-06 05:00:00,1.0
+development-02-01,Poisson bound,True,2031-06-06 01:00:00,4.0
+development-02-02,Poisson bound,False,,
+development-02-03,Poisson bound,False,,
+development-02-04,Poisson bound,True,2031-06-18 04:00:00,2.0
+development-02-05,Poisson bound,True,2031-06-21 06:00:00,1.0
+development-02-06,Poisson bound,True,2031-06-23 22:00:00,6.0
+development-02-07,Poisson bound,True,2031-06-26 03:00:00,1.0
+development-02-08,Poisson bound,True,2031-06-28 08:00:00,1.0
+development-02-09,Poisson bound,True,2031-07-12 08:00:00,1.0
+development-02-10,Poisson bound,True,2031-07-25 18:00:00,7.0
+development-02-11,Poisson bound,False,,
+development-02-12,Poisson bound,True,2031-08-06 05:00:00,1.0
+development-02-01,Poisson tail,True,2031-06-06 01:00:00,4.0
+development-02-02,Poisson tail,False,,
+development-02-03,Poisson tail,False,,
+development-02-04,Poisson tail,True,2031-06-18 04:00:00,2.0
+development-02-05,Poisson tail,True,2031-06-21 06:00:00,1.0
+development-02-06,Poisson tail,True,2031-06-23 22:00:00,6.0
+development-02-07,Poisson tail,True,2031-06-26 03:00:00,1.0
+development-02-08,Poisson tail,True,2031-06-28 08:00:00,1.0
+development-02-09,Poisson tail,True,2031-07-12 08:00:00,1.0
+development-02-10,Poisson tail,True,2031-07-25 18:00:00,7.0
+development-02-11,Poisson tail,False,,
+development-02-12,Poisson tail,True,2031-08-06 05:00:00,1.0
+development-03-01,CUSUM,True,2031-06-02 18:00:00,5.0
+development-03-02,CUSUM,True,2031-06-06 06:00:00,4.0
+development-03-03,CUSUM,True,2031-06-11 21:00:00,2.0
+development-03-04,CUSUM,False,,
+development-03-05,CUSUM,False,,
+development-03-06,CUSUM,True,2031-07-01 09:00:00,1.0
+development-03-07,CUSUM,True,2031-07-06 07:00:00,1.0
+development-03-08,CUSUM,False,,
+development-03-09,CUSUM,True,2031-07-20 22:00:00,5.0
+development-03-10,CUSUM,True,2031-08-20 01:00:00,5.0
+development-03-11,CUSUM,True,2031-08-26 06:00:00,1.0
+development-03-12,CUSUM,True,2031-08-29 23:00:00,1.0
+development-03-01,Residual,True,2031-06-02 17:00:00,4.0
+development-03-02,Residual,True,2031-06-06 06:00:00,4.0
+development-03-03,Residual,True,2031-06-11 22:00:00,3.0
+development-03-04,Residual,False,,
+development-03-05,Residual,False,,
+development-03-06,Residual,True,2031-07-01 09:00:00,1.0
+development-03-07,Residual,True,2031-07-06 07:00:00,1.0
+development-03-08,Residual,False,,
+development-03-09,Residual,True,2031-07-20 22:00:00,5.0
+development-03-10,Residual,True,2031-08-20 01:00:00,5.0
+development-03-11,Residual,True,2031-08-26 06:00:00,1.0
+development-03-12,Residual,True,2031-08-29 23:00:00,1.0
+development-03-01,Poisson bound,True,2031-06-02 17:00:00,4.0
+development-03-02,Poisson bound,True,2031-06-06 06:00:00,4.0
+development-03-03,Poisson bound,True,2031-06-11 22:00:00,3.0
+development-03-04,Poisson bound,False,,
+development-03-05,Poisson bound,False,,
+development-03-06,Poisson bound,True,2031-07-01 09:00:00,1.0
+development-03-07,Poisson bound,True,2031-07-06 07:00:00,1.0
+development-03-08,Poisson bound,False,,
+development-03-09,Poisson bound,True,2031-07-20 22:00:00,5.0
+development-03-10,Poisson bound,True,2031-08-20 03:00:00,7.0
+development-03-11,Poisson bound,True,2031-08-26 06:00:00,1.0
+development-03-12,Poisson bound,True,2031-08-29 23:00:00,1.0
+development-03-01,Poisson tail,True,2031-06-02 17:00:00,4.0
+development-03-02,Poisson tail,True,2031-06-06 06:00:00,4.0
+development-03-03,Poisson tail,True,2031-06-11 22:00:00,3.0
+development-03-04,Poisson tail,False,,
+development-03-05,Poisson tail,False,,
+development-03-06,Poisson tail,True,2031-07-01 09:00:00,1.0
+development-03-07,Poisson tail,True,2031-07-06 07:00:00,1.0
+development-03-08,Poisson tail,False,,
+development-03-09,Poisson tail,True,2031-07-20 22:00:00,5.0
+development-03-10,Poisson tail,True,2031-08-20 03:00:00,7.0
+development-03-11,Poisson tail,True,2031-08-26 06:00:00,1.0
+development-03-12,Poisson tail,True,2031-08-29 23:00:00,1.0
+development-04-01,CUSUM,True,2031-06-10 02:00:00,1.0
+development-04-02,CUSUM,True,2031-06-11 08:00:00,1.0
+development-04-03,CUSUM,True,2031-06-13 18:00:00,3.0
+development-04-04,CUSUM,True,2031-06-27 02:00:00,1.0
+development-04-05,CUSUM,True,2031-06-30 12:00:00,1.0
+development-04-06,CUSUM,False,,
+development-04-07,CUSUM,True,2031-07-17 12:00:00,4.0
+development-04-08,CUSUM,True,2031-08-02 09:00:00,1.0
+development-04-09,CUSUM,True,2031-08-08 06:00:00,3.0
+development-04-10,CUSUM,True,2031-08-11 08:00:00,3.0
+development-04-11,CUSUM,False,,
+development-04-12,CUSUM,True,2031-08-27 12:00:00,5.0
+development-04-01,Residual,True,2031-06-10 02:00:00,1.0
+development-04-02,Residual,True,2031-06-11 08:00:00,1.0
+development-04-03,Residual,True,2031-06-13 18:00:00,3.0
+development-04-04,Residual,True,2031-06-27 02:00:00,1.0
+development-04-05,Residual,True,2031-06-30 12:00:00,1.0
+development-04-06,Residual,False,,
+development-04-07,Residual,True,2031-07-17 14:00:00,6.0
+development-04-08,Residual,True,2031-08-02 09:00:00,1.0
+development-04-09,Residual,True,2031-08-08 07:00:00,4.0
+development-04-10,Residual,True,2031-08-11 07:00:00,2.0
+development-04-11,Residual,True,2031-08-21 03:00:00,1.0
+development-04-12,Residual,False,,
+development-04-01,Poisson bound,True,2031-06-10 02:00:00,1.0
+development-04-02,Poisson bound,True,2031-06-11 08:00:00,1.0
+development-04-03,Poisson bound,True,2031-06-13 18:00:00,3.0
+development-04-04,Poisson bound,True,2031-06-27 02:00:00,1.0
+development-04-05,Poisson bound,True,2031-06-30 12:00:00,1.0
+development-04-06,Poisson bound,False,,
+development-04-07,Poisson bound,True,2031-07-17 14:00:00,6.0
+development-04-08,Poisson bound,True,2031-08-02 09:00:00,1.0
+development-04-09,Poisson bound,True,2031-08-08 07:00:00,4.0
+development-04-10,Poisson bound,True,2031-08-11 07:00:00,2.0
+development-04-11,Poisson bound,False,,
+development-04-12,Poisson bound,False,,
+development-04-01,Poisson tail,True,2031-06-10 02:00:00,1.0
+development-04-02,Poisson tail,True,2031-06-11 08:00:00,1.0
+development-04-03,Poisson tail,True,2031-06-13 18:00:00,3.0
+development-04-04,Poisson tail,True,2031-06-27 02:00:00,1.0
+development-04-05,Poisson tail,True,2031-06-30 12:00:00,1.0
+development-04-06,Poisson tail,False,,
+development-04-07,Poisson tail,True,2031-07-17 14:00:00,6.0
+development-04-08,Poisson tail,True,2031-08-02 09:00:00,1.0
+development-04-09,Poisson tail,True,2031-08-08 07:00:00,4.0
+development-04-10,Poisson tail,True,2031-08-11 07:00:00,2.0
+development-04-11,Poisson tail,False,,
+development-04-12,Poisson tail,False,,
+development-05-01,CUSUM,True,2031-06-02 23:00:00,5.0
+development-05-02,CUSUM,False,,
+development-05-03,CUSUM,True,2031-06-13 04:00:00,4.0
+development-05-04,CUSUM,True,2031-06-22 10:00:00,2.0
+development-05-05,CUSUM,True,2031-07-07 12:00:00,1.0
+development-05-06,CUSUM,True,2031-07-20 03:00:00,4.0
+development-05-07,CUSUM,True,2031-07-24 22:00:00,1.0
+development-05-08,CUSUM,False,,
+development-05-09,CUSUM,False,,
+development-05-10,CUSUM,True,2031-08-09 06:00:00,1.0
+development-05-11,CUSUM,False,,
+development-05-12,CUSUM,True,2031-08-25 16:00:00,5.0
+development-05-01,Residual,True,2031-06-02 23:00:00,5.0
+development-05-02,Residual,True,2031-06-10 10:00:00,1.0
+development-05-03,Residual,True,2031-06-13 05:00:00,5.0
+development-05-04,Residual,True,2031-06-22 09:00:00,1.0
+development-05-05,Residual,True,2031-07-07 12:00:00,1.0
+development-05-06,Residual,True,2031-07-20 03:00:00,4.0
+development-05-07,Residual,True,2031-07-24 22:00:00,1.0
+development-05-08,Residual,False,,
+development-05-09,Residual,False,,
+development-05-10,Residual,True,2031-08-09 06:00:00,1.0
+development-05-11,Residual,False,,
+development-05-12,Residual,True,2031-08-25 15:00:00,4.0
+development-05-01,Poisson bound,True,2031-06-02 23:00:00,5.0
+development-05-02,Poisson bound,True,2031-06-10 10:00:00,1.0
+development-05-03,Poisson bound,True,2031-06-13 05:00:00,5.0
+development-05-04,Poisson bound,True,2031-06-22 09:00:00,1.0
+development-05-05,Poisson bound,True,2031-07-07 12:00:00,1.0
+development-05-06,Poisson bound,True,2031-07-20 04:00:00,5.0
+development-05-07,Poisson bound,True,2031-07-24 22:00:00,1.0
+development-05-08,Poisson bound,False,,
+development-05-09,Poisson bound,False,,
+development-05-10,Poisson bound,True,2031-08-09 06:00:00,1.0
+development-05-11,Poisson bound,False,,
+development-05-12,Poisson bound,True,2031-08-25 15:00:00,4.0
+development-05-01,Poisson tail,True,2031-06-02 23:00:00,5.0
+development-05-02,Poisson tail,True,2031-06-10 10:00:00,1.0
+development-05-03,Poisson tail,True,2031-06-13 05:00:00,5.0
+development-05-04,Poisson tail,True,2031-06-22 09:00:00,1.0
+development-05-05,Poisson tail,True,2031-07-07 12:00:00,1.0
+development-05-06,Poisson tail,True,2031-07-20 04:00:00,5.0
+development-05-07,Poisson tail,True,2031-07-24 22:00:00,1.0
+development-05-08,Poisson tail,False,,
+development-05-09,Poisson tail,False,,
+development-05-10,Poisson tail,True,2031-08-09 06:00:00,1.0
+development-05-11,Poisson tail,False,,
+development-05-12,Poisson tail,True,2031-08-25 15:00:00,4.0
+development-06-01,CUSUM,True,2031-06-09 03:00:00,4.0
+development-06-02,CUSUM,True,2031-06-12 20:00:00,3.0
+development-06-03,CUSUM,True,2031-06-29 17:00:00,6.0
+development-06-04,CUSUM,True,2031-07-08 19:00:00,3.0
+development-06-05,CUSUM,True,2031-07-13 08:00:00,1.0
+development-06-06,CUSUM,True,2031-07-19 04:00:00,1.0
+development-06-07,CUSUM,False,,
+development-06-08,CUSUM,True,2031-07-21 08:00:00,1.0
+development-06-09,CUSUM,False,,
+development-06-10,CUSUM,True,2031-08-11 15:00:00,1.0
+development-06-11,CUSUM,True,2031-08-24 08:00:00,1.0
+development-06-12,CUSUM,True,2031-08-26 06:00:00,4.0
+development-06-01,Residual,True,2031-06-09 03:00:00,4.0
+development-06-02,Residual,True,2031-06-12 20:00:00,3.0
+development-06-03,Residual,True,2031-06-29 17:00:00,6.0
+development-06-04,Residual,True,2031-07-08 19:00:00,3.0
+development-06-05,Residual,True,2031-07-13 08:00:00,1.0
+development-06-06,Residual,True,2031-07-19 04:00:00,1.0
+development-06-07,Residual,False,,
+development-06-08,Residual,True,2031-07-21 08:00:00,1.0
+development-06-09,Residual,False,,
+development-06-10,Residual,True,2031-08-11 15:00:00,1.0
+development-06-11,Residual,True,2031-08-24 08:00:00,1.0
+development-06-12,Residual,True,2031-08-26 05:00:00,3.0
+development-06-01,Poisson bound,True,2031-06-09 03:00:00,4.0
+development-06-02,Poisson bound,True,2031-06-12 20:00:00,3.0
+development-06-03,Poisson bound,True,2031-06-29 17:00:00,6.0
+development-06-04,Poisson bound,True,2031-07-08 19:00:00,3.0
+development-06-05,Poisson bound,True,2031-07-13 08:00:00,1.0
+development-06-06,Poisson bound,True,2031-07-19 04:00:00,1.0
+development-06-07,Poisson bound,False,,
+development-06-08,Poisson bound,True,2031-07-21 08:00:00,1.0
+development-06-09,Poisson bound,False,,
+development-06-10,Poisson bound,True,2031-08-11 15:00:00,1.0
+development-06-11,Poisson bound,True,2031-08-24 08:00:00,1.0
+development-06-12,Poisson bound,True,2031-08-26 06:00:00,4.0
+development-06-01,Poisson tail,True,2031-06-09 03:00:00,4.0
+development-06-02,Poisson tail,True,2031-06-12 20:00:00,3.0
+development-06-03,Poisson tail,True,2031-06-29 17:00:00,6.0
+development-06-04,Poisson tail,True,2031-07-08 19:00:00,3.0
+development-06-05,Poisson tail,True,2031-07-13 08:00:00,1.0
+development-06-06,Poisson tail,True,2031-07-19 04:00:00,1.0
+development-06-07,Poisson tail,False,,
+development-06-08,Poisson tail,True,2031-07-21 08:00:00,1.0
+development-06-09,Poisson tail,False,,
+development-06-10,Poisson tail,True,2031-08-11 15:00:00,1.0
+development-06-11,Poisson tail,True,2031-08-24 08:00:00,1.0
+development-06-12,Poisson tail,True,2031-08-26 06:00:00,4.0
+development-07-01,CUSUM,True,2031-06-03 21:00:00,3.0
+development-07-02,CUSUM,True,2031-06-08 08:00:00,4.0
+development-07-03,CUSUM,False,,
+development-07-04,CUSUM,True,2031-06-26 08:00:00,1.0
+development-07-05,CUSUM,True,2031-06-28 01:00:00,1.0
+development-07-06,CUSUM,True,2031-07-02 07:00:00,2.0
+development-07-07,CUSUM,True,2031-07-08 08:00:00,1.0
+development-07-08,CUSUM,True,2031-07-11 22:00:00,4.0
+development-07-09,CUSUM,False,,
+development-07-10,CUSUM,True,2031-08-10 01:00:00,1.0
+development-07-11,CUSUM,True,2031-08-22 07:00:00,1.0
+development-07-12,CUSUM,True,2031-08-28 20:00:00,7.0
+development-07-01,Residual,True,2031-06-03 21:00:00,3.0
+development-07-02,Residual,True,2031-06-08 07:00:00,3.0
+development-07-03,Residual,True,2031-06-25 02:00:00,1.0
+development-07-04,Residual,True,2031-06-26 08:00:00,1.0
+development-07-05,Residual,True,2031-06-28 01:00:00,1.0
+development-07-06,Residual,False,,
+development-07-07,Residual,True,2031-07-08 08:00:00,1.0
+development-07-08,Residual,True,2031-07-11 22:00:00,4.0
+development-07-09,Residual,False,,
+development-07-10,Residual,True,2031-08-10 01:00:00,1.0
+development-07-11,Residual,True,2031-08-22 07:00:00,1.0
+development-07-12,Residual,True,2031-08-28 21:00:00,8.0
+development-07-01,Poisson bound,True,2031-06-03 21:00:00,3.0
+development-07-02,Poisson bound,True,2031-06-08 07:00:00,3.0
+development-07-03,Poisson bound,False,,
+development-07-04,Poisson bound,True,2031-06-26 08:00:00,1.0
+development-07-05,Poisson bound,True,2031-06-28 01:00:00,1.0
+development-07-06,Poisson bound,False,,
+development-07-07,Poisson bound,True,2031-07-08 08:00:00,1.0
+development-07-08,Poisson bound,True,2031-07-11 22:00:00,4.0
+development-07-09,Poisson bound,False,,
+development-07-10,Poisson bound,True,2031-08-10 01:00:00,1.0
+development-07-11,Poisson bound,True,2031-08-22 07:00:00,1.0
+development-07-12,Poisson bound,True,2031-08-28 21:00:00,8.0
+development-07-01,Poisson tail,True,2031-06-03 21:00:00,3.0
+development-07-02,Poisson tail,True,2031-06-08 07:00:00,3.0
+development-07-03,Poisson tail,False,,
+development-07-04,Poisson tail,True,2031-06-26 08:00:00,1.0
+development-07-05,Poisson tail,True,2031-06-28 01:00:00,1.0
+development-07-06,Poisson tail,False,,
+development-07-07,Poisson tail,True,2031-07-08 08:00:00,1.0
+development-07-08,Poisson tail,True,2031-07-11 22:00:00,4.0
+development-07-09,Poisson tail,False,,
+development-07-10,Poisson tail,True,2031-08-10 01:00:00,1.0
+development-07-11,Poisson tail,True,2031-08-22 07:00:00,1.0
+development-07-12,Poisson tail,True,2031-08-28 21:00:00,8.0
+development-08-01,CUSUM,False,,
+development-08-02,CUSUM,True,2031-06-26 08:00:00,1.0
+development-08-03,CUSUM,True,2031-06-29 02:00:00,3.0
+development-08-04,CUSUM,True,2031-07-11 20:00:00,3.0
+development-08-05,CUSUM,True,2031-07-14 05:00:00,1.0
+development-08-06,CUSUM,True,2031-07-22 12:00:00,2.0
+development-08-07,CUSUM,True,2031-08-02 19:00:00,3.0
+development-08-08,CUSUM,True,2031-08-08 00:00:00,1.0
+development-08-09,CUSUM,True,2031-08-15 15:00:00,6.0
+development-08-10,CUSUM,False,,
+development-08-11,CUSUM,True,2031-08-26 19:00:00,2.0
+development-08-12,CUSUM,True,2031-08-28 09:00:00,1.0
+development-08-01,Residual,False,,
+development-08-02,Residual,True,2031-06-26 08:00:00,1.0
+development-08-03,Residual,True,2031-06-29 02:00:00,3.0
+development-08-04,Residual,True,2031-07-11 22:00:00,5.0
+development-08-05,Residual,True,2031-07-14 05:00:00,1.0
+development-08-06,Residual,True,2031-07-22 12:00:00,2.0
+development-08-07,Residual,True,2031-08-02 18:00:00,2.0
+development-08-08,Residual,True,2031-08-08 00:00:00,1.0
+development-08-09,Residual,True,2031-08-15 13:00:00,4.0
+development-08-10,Residual,False,,
+development-08-11,Residual,True,2031-08-26 19:00:00,2.0
+development-08-12,Residual,True,2031-08-28 09:00:00,1.0
+development-08-01,Poisson bound,False,,
+development-08-02,Poisson bound,True,2031-06-26 08:00:00,1.0
+development-08-03,Poisson bound,False,,
+development-08-04,Poisson bound,True,2031-07-11 22:00:00,5.0
+development-08-05,Poisson bound,True,2031-07-14 05:00:00,1.0
+development-08-06,Poisson bound,True,2031-07-22 12:00:00,2.0
+development-08-07,Poisson bound,True,2031-08-02 18:00:00,2.0
+development-08-08,Poisson bound,True,2031-08-08 00:00:00,1.0
+development-08-09,Poisson bound,True,2031-08-15 13:00:00,4.0
+development-08-10,Poisson bound,False,,
+development-08-11,Poisson bound,True,2031-08-26 19:00:00,2.0
+development-08-12,Poisson bound,True,2031-08-28 09:00:00,1.0
+development-08-01,Poisson tail,False,,
+development-08-02,Poisson tail,True,2031-06-26 08:00:00,1.0
+development-08-03,Poisson tail,False,,
+development-08-04,Poisson tail,True,2031-07-11 22:00:00,5.0
+development-08-05,Poisson tail,True,2031-07-14 05:00:00,1.0
+development-08-06,Poisson tail,True,2031-07-22 12:00:00,2.0
+development-08-07,Poisson tail,True,2031-08-02 18:00:00,2.0
+development-08-08,Poisson tail,True,2031-08-08 00:00:00,1.0
+development-08-09,Poisson tail,True,2031-08-15 13:00:00,4.0
+development-08-10,Poisson tail,False,,
+development-08-11,Poisson tail,True,2031-08-26 19:00:00,2.0
+development-08-12,Poisson tail,True,2031-08-28 09:00:00,1.0
+development-09-01,CUSUM,True,2031-06-05 20:00:00,5.0
+development-09-02,CUSUM,True,2031-06-07 18:00:00,1.0
+development-09-03,CUSUM,False,,
+development-09-04,CUSUM,True,2031-06-12 09:00:00,2.0
+development-09-05,CUSUM,True,2031-06-16 03:00:00,3.0
+development-09-06,CUSUM,True,2031-06-18 22:00:00,1.0
+development-09-07,CUSUM,True,2031-07-06 06:00:00,1.0
+development-09-08,CUSUM,True,2031-07-12 05:00:00,1.0
+development-09-09,CUSUM,True,2031-07-13 07:00:00,3.0
+development-09-10,CUSUM,True,2031-08-09 07:00:00,1.0
+development-09-11,CUSUM,True,2031-08-21 06:00:00,1.0
+development-09-12,CUSUM,True,2031-08-31 07:00:00,3.0
+development-09-01,Residual,False,,
+development-09-02,Residual,True,2031-06-07 18:00:00,1.0
+development-09-03,Residual,False,,
+development-09-04,Residual,False,,
+development-09-05,Residual,True,2031-06-16 01:00:00,1.0
+development-09-06,Residual,True,2031-06-19 00:00:00,3.0
+development-09-07,Residual,True,2031-07-06 06:00:00,1.0
+development-09-08,Residual,True,2031-07-12 05:00:00,1.0
+development-09-09,Residual,False,,
+development-09-10,Residual,True,2031-08-09 07:00:00,1.0
+development-09-11,Residual,True,2031-08-21 06:00:00,1.0
+development-09-12,Residual,True,2031-08-31 07:00:00,3.0
+development-09-01,Poisson bound,False,,
+development-09-02,Poisson bound,True,2031-06-07 18:00:00,1.0
+development-09-03,Poisson bound,False,,
+development-09-04,Poisson bound,False,,
+development-09-05,Poisson bound,False,,
+development-09-06,Poisson bound,True,2031-06-19 00:00:00,3.0
+development-09-07,Poisson bound,True,2031-07-06 06:00:00,1.0
+development-09-08,Poisson bound,True,2031-07-12 05:00:00,1.0
+development-09-09,Poisson bound,False,,
+development-09-10,Poisson bound,True,2031-08-09 07:00:00,1.0
+development-09-11,Poisson bound,True,2031-08-21 06:00:00,1.0
+development-09-12,Poisson bound,True,2031-08-31 07:00:00,3.0
+development-09-01,Poisson tail,False,,
+development-09-02,Poisson tail,True,2031-06-07 18:00:00,1.0
+development-09-03,Poisson tail,False,,
+development-09-04,Poisson tail,False,,
+development-09-05,Poisson tail,False,,
+development-09-06,Poisson tail,True,2031-06-19 00:00:00,3.0
+development-09-07,Poisson tail,True,2031-07-06 06:00:00,1.0
+development-09-08,Poisson tail,True,2031-07-12 05:00:00,1.0
+development-09-09,Poisson tail,False,,
+development-09-10,Poisson tail,True,2031-08-09 07:00:00,1.0
+development-09-11,Poisson tail,True,2031-08-21 06:00:00,1.0
+development-09-12,Poisson tail,True,2031-08-31 07:00:00,3.0
+development-10-01,CUSUM,True,2031-06-05 11:00:00,3.0
+development-10-02,CUSUM,True,2031-06-10 07:00:00,3.0
+development-10-03,CUSUM,True,2031-06-11 06:00:00,3.0
+development-10-04,CUSUM,True,2031-06-13 03:00:00,1.0
+development-10-05,CUSUM,True,2031-06-16 20:00:00,1.0
+development-10-06,CUSUM,True,2031-06-21 18:00:00,4.0
+development-10-07,CUSUM,True,2031-06-24 06:00:00,2.0
+development-10-08,CUSUM,True,2031-06-30 17:00:00,1.0
+development-10-09,CUSUM,True,2031-07-07 12:00:00,1.0
+development-10-10,CUSUM,False,,
+development-10-11,CUSUM,False,,
+development-10-12,CUSUM,False,,
+development-10-01,Residual,False,,
+development-10-02,Residual,False,,
+development-10-03,Residual,True,2031-06-11 07:00:00,4.0
+development-10-04,Residual,True,2031-06-13 03:00:00,1.0
+development-10-05,Residual,True,2031-06-16 20:00:00,1.0
+development-10-06,Residual,True,2031-06-21 17:00:00,3.0
+development-10-07,Residual,True,2031-06-24 08:00:00,4.0
+development-10-08,Residual,True,2031-06-30 17:00:00,1.0
+development-10-09,Residual,True,2031-07-07 12:00:00,1.0
+development-10-10,Residual,True,2031-07-11 05:00:00,1.0
+development-10-11,Residual,False,,
+development-10-12,Residual,False,,
+development-10-01,Poisson bound,False,,
+development-10-02,Poisson bound,False,,
+development-10-03,Poisson bound,True,2031-06-11 07:00:00,4.0
+development-10-04,Poisson bound,True,2031-06-13 03:00:00,1.0
+development-10-05,Poisson bound,True,2031-06-16 20:00:00,1.0
+development-10-06,Poisson bound,True,2031-06-21 17:00:00,3.0
+development-10-07,Poisson bound,True,2031-06-24 08:00:00,4.0
+development-10-08,Poisson bound,True,2031-06-30 17:00:00,1.0
+development-10-09,Poisson bound,True,2031-07-07 12:00:00,1.0
+development-10-10,Poisson bound,False,,
+development-10-11,Poisson bound,False,,
+development-10-12,Poisson bound,False,,
+development-10-01,Poisson tail,False,,
+development-10-02,Poisson tail,False,,
+development-10-03,Poisson tail,True,2031-06-11 07:00:00,4.0
+development-10-04,Poisson tail,True,2031-06-13 03:00:00,1.0
+development-10-05,Poisson tail,True,2031-06-16 20:00:00,1.0
+development-10-06,Poisson tail,True,2031-06-21 17:00:00,3.0
+development-10-07,Poisson tail,True,2031-06-24 08:00:00,4.0
+development-10-08,Poisson tail,True,2031-06-30 17:00:00,1.0
+development-10-09,Poisson tail,True,2031-07-07 12:00:00,1.0
+development-10-10,Poisson tail,False,,
+development-10-11,Poisson tail,False,,
+development-10-12,Poisson tail,False,,
+development-11-01,CUSUM,False,,
+development-11-02,CUSUM,False,,
+development-11-03,CUSUM,True,2031-06-30 20:00:00,3.0
+development-11-04,CUSUM,True,2031-07-07 23:00:00,4.0
+development-11-05,CUSUM,True,2031-07-21 08:00:00,3.0
+development-11-06,CUSUM,True,2031-07-22 07:00:00,1.0
+development-11-07,CUSUM,True,2031-08-04 10:00:00,1.0
+development-11-08,CUSUM,True,2031-08-07 16:00:00,3.0
+development-11-09,CUSUM,False,,
+development-11-10,CUSUM,True,2031-08-17 03:00:00,1.0
+development-11-11,CUSUM,True,2031-08-18 05:00:00,3.0
+development-11-12,CUSUM,True,2031-08-31 03:00:00,1.0
+development-11-01,Residual,True,2031-06-12 00:00:00,1.0
+development-11-02,Residual,False,,
+development-11-03,Residual,True,2031-06-30 22:00:00,5.0
+development-11-04,Residual,True,2031-07-08 00:00:00,5.0
+development-11-05,Residual,True,2031-07-21 08:00:00,3.0
+development-11-06,Residual,True,2031-07-22 07:00:00,1.0
+development-11-07,Residual,True,2031-08-04 10:00:00,1.0
+development-11-08,Residual,True,2031-08-07 16:00:00,3.0
+development-11-09,Residual,False,,
+development-11-10,Residual,True,2031-08-17 03:00:00,1.0
+development-11-11,Residual,True,2031-08-18 07:00:00,5.0
+development-11-12,Residual,True,2031-08-31 03:00:00,1.0
+development-11-01,Poisson bound,False,,
+development-11-02,Poisson bound,False,,
+development-11-03,Poisson bound,True,2031-06-30 23:00:00,6.0
+development-11-04,Poisson bound,False,,
+development-11-05,Poisson bound,True,2031-07-21 08:00:00,3.0
+development-11-06,Poisson bound,True,2031-07-22 07:00:00,1.0
+development-11-07,Poisson bound,True,2031-08-04 10:00:00,1.0
+development-11-08,Poisson bound,True,2031-08-07 16:00:00,3.0
+development-11-09,Poisson bound,False,,
+development-11-10,Poisson bound,False,,
+development-11-11,Poisson bound,True,2031-08-18 07:00:00,5.0
+development-11-12,Poisson bound,True,2031-08-31 03:00:00,1.0
+development-11-01,Poisson tail,False,,
+development-11-02,Poisson tail,False,,
+development-11-03,Poisson tail,True,2031-06-30 23:00:00,6.0
+development-11-04,Poisson tail,False,,
+development-11-05,Poisson tail,True,2031-07-21 08:00:00,3.0
+development-11-06,Poisson tail,True,2031-07-22 07:00:00,1.0
+development-11-07,Poisson tail,True,2031-08-04 10:00:00,1.0
+development-11-08,Poisson tail,True,2031-08-07 16:00:00,3.0
+development-11-09,Poisson tail,False,,
+development-11-10,Poisson tail,False,,
+development-11-11,Poisson tail,True,2031-08-18 07:00:00,5.0
+development-11-12,Poisson tail,True,2031-08-31 03:00:00,1.0
+development-12-01,CUSUM,True,2031-06-14 19:00:00,2.0
+development-12-02,CUSUM,False,,
+development-12-03,CUSUM,True,2031-07-07 16:00:00,4.0
+development-12-04,CUSUM,False,,
+development-12-05,CUSUM,True,2031-07-17 06:00:00,1.0
+development-12-06,CUSUM,True,2031-07-21 22:00:00,2.0
+development-12-07,CUSUM,True,2031-07-27 18:00:00,6.0
+development-12-08,CUSUM,True,2031-08-01 00:00:00,1.0
+development-12-09,CUSUM,True,2031-08-02 01:00:00,5.0
+development-12-10,CUSUM,False,,
+development-12-11,CUSUM,False,,
+development-12-12,CUSUM,True,2031-08-28 06:00:00,1.0
+development-12-01,Residual,True,2031-06-14 19:00:00,2.0
+development-12-02,Residual,True,2031-06-30 03:00:00,1.0
+development-12-03,Residual,True,2031-07-07 16:00:00,4.0
+development-12-04,Residual,False,,
+development-12-05,Residual,True,2031-07-17 06:00:00,1.0
+development-12-06,Residual,False,,
+development-12-07,Residual,False,,
+development-12-08,Residual,True,2031-08-01 00:00:00,1.0
+development-12-09,Residual,True,2031-08-02 01:00:00,5.0
+development-12-10,Residual,False,,
+development-12-11,Residual,True,2031-08-24 16:00:00,1.0
+development-12-12,Residual,True,2031-08-28 06:00:00,1.0
+development-12-01,Poisson bound,True,2031-06-14 19:00:00,2.0
+development-12-02,Poisson bound,False,,
+development-12-03,Poisson bound,True,2031-07-07 16:00:00,4.0
+development-12-04,Poisson bound,False,,
+development-12-05,Poisson bound,True,2031-07-17 06:00:00,1.0
+development-12-06,Poisson bound,False,,
+development-12-07,Poisson bound,False,,
+development-12-08,Poisson bound,True,2031-08-01 00:00:00,1.0
+development-12-09,Poisson bound,True,2031-08-02 03:00:00,7.0
+development-12-10,Poisson bound,False,,
+development-12-11,Poisson bound,True,2031-08-24 16:00:00,1.0
+development-12-12,Poisson bound,True,2031-08-28 06:00:00,1.0
+development-12-01,Poisson tail,True,2031-06-14 19:00:00,2.0
+development-12-02,Poisson tail,False,,
+development-12-03,Poisson tail,True,2031-07-07 16:00:00,4.0
+development-12-04,Poisson tail,False,,
+development-12-05,Poisson tail,True,2031-07-17 06:00:00,1.0
+development-12-06,Poisson tail,False,,
+development-12-07,Poisson tail,False,,
+development-12-08,Poisson tail,True,2031-08-01 00:00:00,1.0
+development-12-09,Poisson tail,True,2031-08-02 03:00:00,7.0
+development-12-10,Poisson tail,False,,
+development-12-11,Poisson tail,True,2031-08-24 16:00:00,1.0
+development-12-12,Poisson tail,True,2031-08-28 06:00:00,1.0
+development-13-01,CUSUM,True,2031-06-11 00:00:00,5.0
+development-13-02,CUSUM,True,2031-06-23 22:00:00,1.0
+development-13-03,CUSUM,False,,
+development-13-04,CUSUM,True,2031-06-28 10:00:00,1.0
+development-13-05,CUSUM,True,2031-07-01 01:00:00,2.0
+development-13-06,CUSUM,False,,
+development-13-07,CUSUM,True,2031-07-09 23:00:00,5.0
+development-13-08,CUSUM,True,2031-07-15 21:00:00,1.0
+development-13-09,CUSUM,True,2031-07-21 11:00:00,4.0
+development-13-10,CUSUM,True,2031-08-05 03:00:00,1.0
+development-13-11,CUSUM,True,2031-08-24 08:00:00,2.0
+development-13-12,CUSUM,True,2031-08-27 06:00:00,1.0
+development-13-01,Residual,True,2031-06-11 00:00:00,5.0
+development-13-02,Residual,True,2031-06-23 22:00:00,1.0
+development-13-03,Residual,False,,
+development-13-04,Residual,True,2031-06-28 10:00:00,1.0
+development-13-05,Residual,False,,
+development-13-06,Residual,False,,
+development-13-07,Residual,True,2031-07-09 23:00:00,5.0
+development-13-08,Residual,True,2031-07-15 21:00:00,1.0
+development-13-09,Residual,True,2031-07-21 11:00:00,4.0
+development-13-10,Residual,True,2031-08-05 03:00:00,1.0
+development-13-11,Residual,True,2031-08-24 07:00:00,1.0
+development-13-12,Residual,True,2031-08-27 06:00:00,1.0
+development-13-01,Poisson bound,True,2031-06-11 00:00:00,5.0
+development-13-02,Poisson bound,True,2031-06-23 22:00:00,1.0
+development-13-03,Poisson bound,False,,
+development-13-04,Poisson bound,True,2031-06-28 10:00:00,1.0
+development-13-05,Poisson bound,False,,
+development-13-06,Poisson bound,False,,
+development-13-07,Poisson bound,True,2031-07-09 23:00:00,5.0
+development-13-08,Poisson bound,True,2031-07-15 21:00:00,1.0
+development-13-09,Poisson bound,True,2031-07-21 11:00:00,4.0
+development-13-10,Poisson bound,True,2031-08-05 03:00:00,1.0
+development-13-11,Poisson bound,True,2031-08-24 07:00:00,1.0
+development-13-12,Poisson bound,True,2031-08-27 06:00:00,1.0
+development-13-01,Poisson tail,True,2031-06-11 00:00:00,5.0
+development-13-02,Poisson tail,True,2031-06-23 22:00:00,1.0
+development-13-03,Poisson tail,False,,
+development-13-04,Poisson tail,True,2031-06-28 10:00:00,1.0
+development-13-05,Poisson tail,False,,
+development-13-06,Poisson tail,False,,
+development-13-07,Poisson tail,True,2031-07-09 23:00:00,5.0
+development-13-08,Poisson tail,True,2031-07-15 21:00:00,1.0
+development-13-09,Poisson tail,True,2031-07-21 11:00:00,4.0
+development-13-10,Poisson tail,True,2031-08-05 03:00:00,1.0
+development-13-11,Poisson tail,True,2031-08-24 07:00:00,1.0
+development-13-12,Poisson tail,True,2031-08-27 06:00:00,1.0
+development-14-01,CUSUM,True,2031-06-03 02:00:00,1.0
+development-14-02,CUSUM,False,,
+development-14-03,CUSUM,False,,
+development-14-04,CUSUM,True,2031-06-11 00:00:00,5.0
+development-14-05,CUSUM,True,2031-06-29 23:00:00,3.0
+development-14-06,CUSUM,True,2031-07-01 21:00:00,8.0
+development-14-07,CUSUM,True,2031-07-10 16:00:00,4.0
+development-14-08,CUSUM,True,2031-07-16 23:00:00,1.0
+development-14-09,CUSUM,False,,
+development-14-10,CUSUM,True,2031-08-13 12:00:00,3.0
+development-14-11,CUSUM,True,2031-08-16 05:00:00,1.0
+development-14-12,CUSUM,False,,
+development-14-01,Residual,True,2031-06-03 02:00:00,1.0
+development-14-02,Residual,True,2031-06-04 14:00:00,4.0
+development-14-03,Residual,False,,
+development-14-04,Residual,True,2031-06-11 00:00:00,5.0
+development-14-05,Residual,True,2031-06-29 23:00:00,3.0
+development-14-06,Residual,True,2031-07-01 21:00:00,8.0
+development-14-07,Residual,True,2031-07-10 22:00:00,10.0
+development-14-08,Residual,True,2031-07-16 23:00:00,1.0
+development-14-09,Residual,False,,
+development-14-10,Residual,False,,
+development-14-11,Residual,True,2031-08-16 05:00:00,1.0
+development-14-12,Residual,False,,
+development-14-01,Poisson bound,True,2031-06-03 02:00:00,1.0
+development-14-02,Poisson bound,True,2031-06-04 14:00:00,4.0
+development-14-03,Poisson bound,False,,
+development-14-04,Poisson bound,False,,
+development-14-05,Poisson bound,True,2031-06-29 23:00:00,3.0
+development-14-06,Poisson bound,True,2031-07-01 21:00:00,8.0
+development-14-07,Poisson bound,True,2031-07-10 22:00:00,10.0
+development-14-08,Poisson bound,True,2031-07-16 23:00:00,1.0
+development-14-09,Poisson bound,False,,
+development-14-10,Poisson bound,False,,
+development-14-11,Poisson bound,True,2031-08-16 05:00:00,1.0
+development-14-12,Poisson bound,False,,
+development-14-01,Poisson tail,True,2031-06-03 02:00:00,1.0
+development-14-02,Poisson tail,True,2031-06-04 14:00:00,4.0
+development-14-03,Poisson tail,False,,
+development-14-04,Poisson tail,False,,
+development-14-05,Poisson tail,True,2031-06-29 23:00:00,3.0
+development-14-06,Poisson tail,True,2031-07-01 21:00:00,8.0
+development-14-07,Poisson tail,True,2031-07-10 22:00:00,10.0
+development-14-08,Poisson tail,True,2031-07-16 23:00:00,1.0
+development-14-09,Poisson tail,False,,
+development-14-10,Poisson tail,False,,
+development-14-11,Poisson tail,True,2031-08-16 05:00:00,1.0
+development-14-12,Poisson tail,False,,
+development-15-01,CUSUM,True,2031-06-08 14:00:00,1.0
+development-15-02,CUSUM,True,2031-06-14 11:00:00,1.0
+development-15-03,CUSUM,False,,
+development-15-04,CUSUM,True,2031-07-03 17:00:00,1.0
+development-15-05,CUSUM,True,2031-07-11 00:00:00,3.0
+development-15-06,CUSUM,True,2031-07-21 05:00:00,3.0
+development-15-07,CUSUM,True,2031-07-23 11:00:00,6.0
+development-15-08,CUSUM,False,,
+development-15-09,CUSUM,False,,
+development-15-10,CUSUM,True,2031-08-11 01:00:00,2.0
+development-15-11,CUSUM,True,2031-08-15 11:00:00,1.0
+development-15-12,CUSUM,False,,
+development-15-01,Residual,True,2031-06-08 14:00:00,1.0
+development-15-02,Residual,True,2031-06-14 11:00:00,1.0
+development-15-03,Residual,False,,
+development-15-04,Residual,True,2031-07-03 17:00:00,1.0
+development-15-05,Residual,True,2031-07-11 00:00:00,3.0
+development-15-06,Residual,True,2031-07-21 05:00:00,3.0
+development-15-07,Residual,True,2031-07-23 11:00:00,6.0
+development-15-08,Residual,False,,
+development-15-09,Residual,False,,
+development-15-10,Residual,True,2031-08-11 03:00:00,4.0
+development-15-11,Residual,True,2031-08-15 11:00:00,1.0
+development-15-12,Residual,False,,
+development-15-01,Poisson bound,True,2031-06-08 14:00:00,1.0
+development-15-02,Poisson bound,True,2031-06-14 11:00:00,1.0
+development-15-03,Poisson bound,False,,
+development-15-04,Poisson bound,True,2031-07-03 17:00:00,1.0
+development-15-05,Poisson bound,True,2031-07-11 03:00:00,6.0
+development-15-06,Poisson bound,True,2031-07-21 07:00:00,5.0
+development-15-07,Poisson bound,True,2031-07-23 11:00:00,6.0
+development-15-08,Poisson bound,False,,
+development-15-09,Poisson bound,False,,
+development-15-10,Poisson bound,True,2031-08-11 03:00:00,4.0
+development-15-11,Poisson bound,True,2031-08-15 11:00:00,1.0
+development-15-12,Poisson bound,False,,
+development-15-01,Poisson tail,True,2031-06-08 14:00:00,1.0
+development-15-02,Poisson tail,True,2031-06-14 11:00:00,1.0
+development-15-03,Poisson tail,False,,
+development-15-04,Poisson tail,True,2031-07-03 17:00:00,1.0
+development-15-05,Poisson tail,True,2031-07-11 03:00:00,6.0
+development-15-06,Poisson tail,True,2031-07-21 07:00:00,5.0
+development-15-07,Poisson tail,True,2031-07-23 11:00:00,6.0
+development-15-08,Poisson tail,False,,
+development-15-09,Poisson tail,False,,
+development-15-10,Poisson tail,True,2031-08-11 03:00:00,4.0
+development-15-11,Poisson tail,True,2031-08-15 11:00:00,1.0
+development-15-12,Poisson tail,False,,
+development-16-01,CUSUM,False,,
+development-16-02,CUSUM,True,2031-06-07 19:00:00,1.0
+development-16-03,CUSUM,True,2031-06-17 18:00:00,6.0
+development-16-04,CUSUM,True,2031-06-22 14:00:00,1.0
+development-16-05,CUSUM,True,2031-06-24 16:00:00,5.0
+development-16-06,CUSUM,False,,
+development-16-07,CUSUM,True,2031-07-07 22:00:00,1.0
+development-16-08,CUSUM,True,2031-07-17 08:00:00,1.0
+development-16-09,CUSUM,True,2031-07-31 09:00:00,1.0
+development-16-10,CUSUM,False,,
+development-16-11,CUSUM,True,2031-08-13 17:00:00,1.0
+development-16-12,CUSUM,True,2031-08-15 08:00:00,1.0
+development-16-01,Residual,False,,
+development-16-02,Residual,True,2031-06-07 23:00:00,5.0
+development-16-03,Residual,False,,
+development-16-04,Residual,True,2031-06-22 14:00:00,1.0
+development-16-05,Residual,True,2031-06-24 12:00:00,1.0
+development-16-06,Residual,False,,
+development-16-07,Residual,True,2031-07-07 22:00:00,1.0
+development-16-08,Residual,True,2031-07-17 08:00:00,1.0
+development-16-09,Residual,True,2031-07-31 09:00:00,1.0
+development-16-10,Residual,False,,
+development-16-11,Residual,True,2031-08-13 17:00:00,1.0
+development-16-12,Residual,True,2031-08-15 08:00:00,1.0
+development-16-01,Poisson bound,False,,
+development-16-02,Poisson bound,True,2031-06-07 23:00:00,5.0
+development-16-03,Poisson bound,False,,
+development-16-04,Poisson bound,True,2031-06-22 14:00:00,1.0
+development-16-05,Poisson bound,True,2031-06-24 12:00:00,1.0
+development-16-06,Poisson bound,False,,
+development-16-07,Poisson bound,True,2031-07-07 22:00:00,1.0
+development-16-08,Poisson bound,True,2031-07-17 08:00:00,1.0
+development-16-09,Poisson bound,True,2031-07-31 09:00:00,1.0
+development-16-10,Poisson bound,False,,
+development-16-11,Poisson bound,True,2031-08-13 17:00:00,1.0
+development-16-12,Poisson bound,False,,
+development-16-01,Poisson tail,False,,
+development-16-02,Poisson tail,True,2031-06-07 23:00:00,5.0
+development-16-03,Poisson tail,False,,
+development-16-04,Poisson tail,True,2031-06-22 14:00:00,1.0
+development-16-05,Poisson tail,True,2031-06-24 12:00:00,1.0
+development-16-06,Poisson tail,False,,
+development-16-07,Poisson tail,True,2031-07-07 22:00:00,1.0
+development-16-08,Poisson tail,True,2031-07-17 08:00:00,1.0
+development-16-09,Poisson tail,True,2031-07-31 09:00:00,1.0
+development-16-10,Poisson tail,False,,
+development-16-11,Poisson tail,True,2031-08-13 17:00:00,1.0
+development-16-12,Poisson tail,False,,
+development-17-01,CUSUM,False,,
+development-17-02,CUSUM,False,,
+development-17-03,CUSUM,True,2031-06-20 06:00:00,2.0
+development-17-04,CUSUM,True,2031-06-26 12:00:00,2.0
+development-17-05,CUSUM,True,2031-07-11 20:00:00,4.0
+development-17-06,CUSUM,False,,
+development-17-07,CUSUM,True,2031-08-01 14:00:00,4.0
+development-17-08,CUSUM,False,,
+development-17-09,CUSUM,False,,
+development-17-10,CUSUM,True,2031-08-18 22:00:00,1.0
+development-17-11,CUSUM,True,2031-08-21 03:00:00,5.0
+development-17-12,CUSUM,True,2031-08-30 13:00:00,2.0
+development-17-01,Residual,True,2031-06-09 11:00:00,1.0
+development-17-02,Residual,False,,
+development-17-03,Residual,True,2031-06-20 06:00:00,2.0
+development-17-04,Residual,True,2031-06-26 12:00:00,2.0
+development-17-05,Residual,True,2031-07-11 22:00:00,6.0
+development-17-06,Residual,False,,
+development-17-07,Residual,True,2031-08-01 12:00:00,2.0
+development-17-08,Residual,False,,
+development-17-09,Residual,True,2031-08-14 18:00:00,6.0
+development-17-10,Residual,True,2031-08-18 22:00:00,1.0
+development-17-11,Residual,True,2031-08-21 03:00:00,5.0
+development-17-12,Residual,True,2031-08-30 12:00:00,1.0
+development-17-01,Poisson bound,True,2031-06-09 11:00:00,1.0
+development-17-02,Poisson bound,False,,
+development-17-03,Poisson bound,True,2031-06-20 06:00:00,2.0
+development-17-04,Poisson bound,True,2031-06-26 12:00:00,2.0
+development-17-05,Poisson bound,True,2031-07-11 22:00:00,6.0
+development-17-06,Poisson bound,False,,
+development-17-07,Poisson bound,True,2031-08-01 12:00:00,2.0
+development-17-08,Poisson bound,False,,
+development-17-09,Poisson bound,True,2031-08-14 18:00:00,6.0
+development-17-10,Poisson bound,True,2031-08-18 22:00:00,1.0
+development-17-11,Poisson bound,True,2031-08-21 03:00:00,5.0
+development-17-12,Poisson bound,True,2031-08-30 12:00:00,1.0
+development-17-01,Poisson tail,True,2031-06-09 11:00:00,1.0
+development-17-02,Poisson tail,False,,
+development-17-03,Poisson tail,True,2031-06-20 06:00:00,2.0
+development-17-04,Poisson tail,True,2031-06-26 12:00:00,2.0
+development-17-05,Poisson tail,True,2031-07-11 22:00:00,6.0
+development-17-06,Poisson tail,False,,
+development-17-07,Poisson tail,True,2031-08-01 12:00:00,2.0
+development-17-08,Poisson tail,False,,
+development-17-09,Poisson tail,True,2031-08-14 18:00:00,6.0
+development-17-10,Poisson tail,True,2031-08-18 22:00:00,1.0
+development-17-11,Poisson tail,True,2031-08-21 03:00:00,5.0
+development-17-12,Poisson tail,True,2031-08-30 12:00:00,1.0
+development-18-01,CUSUM,True,2031-06-04 23:00:00,5.0
+development-18-02,CUSUM,True,2031-06-07 04:00:00,3.0
+development-18-03,CUSUM,True,2031-06-15 08:00:00,1.0
+development-18-04,CUSUM,True,2031-06-18 08:00:00,2.0
+development-18-05,CUSUM,True,2031-06-19 01:00:00,1.0
+development-18-06,CUSUM,True,2031-07-07 10:00:00,1.0
+development-18-07,CUSUM,True,2031-07-09 07:00:00,1.0
+development-18-08,CUSUM,True,2031-07-16 17:00:00,3.0
+development-18-09,CUSUM,False,,
+development-18-10,CUSUM,False,,
+development-18-11,CUSUM,True,2031-08-15 15:00:00,4.0
+development-18-12,CUSUM,False,,
+development-18-01,Residual,True,2031-06-04 23:00:00,5.0
+development-18-02,Residual,True,2031-06-07 04:00:00,3.0
+development-18-03,Residual,True,2031-06-15 08:00:00,1.0
+development-18-04,Residual,True,2031-06-18 08:00:00,2.0
+development-18-05,Residual,True,2031-06-19 01:00:00,1.0
+development-18-06,Residual,True,2031-07-07 10:00:00,1.0
+development-18-07,Residual,True,2031-07-09 07:00:00,1.0
+development-18-08,Residual,True,2031-07-16 15:00:00,1.0
+development-18-09,Residual,False,,
+development-18-10,Residual,False,,
+development-18-11,Residual,True,2031-08-15 15:00:00,4.0
+development-18-12,Residual,False,,
+development-18-01,Poisson bound,True,2031-06-04 23:00:00,5.0
+development-18-02,Poisson bound,True,2031-06-07 04:00:00,3.0
+development-18-03,Poisson bound,True,2031-06-15 08:00:00,1.0
+development-18-04,Poisson bound,True,2031-06-18 08:00:00,2.0
+development-18-05,Poisson bound,True,2031-06-19 01:00:00,1.0
+development-18-06,Poisson bound,True,2031-07-07 10:00:00,1.0
+development-18-07,Poisson bound,True,2031-07-09 07:00:00,1.0
+development-18-08,Poisson bound,True,2031-07-16 15:00:00,1.0
+development-18-09,Poisson bound,False,,
+development-18-10,Poisson bound,False,,
+development-18-11,Poisson bound,True,2031-08-15 15:00:00,4.0
+development-18-12,Poisson bound,False,,
+development-18-01,Poisson tail,True,2031-06-04 23:00:00,5.0
+development-18-02,Poisson tail,True,2031-06-07 04:00:00,3.0
+development-18-03,Poisson tail,True,2031-06-15 08:00:00,1.0
+development-18-04,Poisson tail,True,2031-06-18 08:00:00,2.0
+development-18-05,Poisson tail,True,2031-06-19 01:00:00,1.0
+development-18-06,Poisson tail,True,2031-07-07 10:00:00,1.0
+development-18-07,Poisson tail,True,2031-07-09 07:00:00,1.0
+development-18-08,Poisson tail,True,2031-07-16 15:00:00,1.0
+development-18-09,Poisson tail,False,,
+development-18-10,Poisson tail,False,,
+development-18-11,Poisson tail,True,2031-08-15 15:00:00,4.0
+development-18-12,Poisson tail,False,,
+development-19-01,CUSUM,False,,
+development-19-02,CUSUM,True,2031-07-14 02:00:00,1.0
+development-19-03,CUSUM,False,,
+development-19-04,CUSUM,True,2031-07-22 05:00:00,1.0
+development-19-05,CUSUM,True,2031-07-31 01:00:00,1.0
+development-19-06,CUSUM,True,2031-08-01 06:00:00,1.0
+development-19-07,CUSUM,True,2031-08-02 18:00:00,6.0
+development-19-08,CUSUM,False,,
+development-19-09,CUSUM,True,2031-08-16 01:00:00,5.0
+development-19-10,CUSUM,True,2031-08-20 02:00:00,1.0
+development-19-11,CUSUM,False,,
+development-19-12,CUSUM,False,,
+development-19-01,Residual,False,,
+development-19-02,Residual,True,2031-07-14 02:00:00,1.0
+development-19-03,Residual,False,,
+development-19-04,Residual,True,2031-07-22 05:00:00,1.0
+development-19-05,Residual,True,2031-07-31 01:00:00,1.0
+development-19-06,Residual,True,2031-08-01 06:00:00,1.0
+development-19-07,Residual,True,2031-08-02 18:00:00,6.0
+development-19-08,Residual,False,,
+development-19-09,Residual,True,2031-08-16 01:00:00,5.0
+development-19-10,Residual,True,2031-08-20 02:00:00,1.0
+development-19-11,Residual,False,,
+development-19-12,Residual,False,,
+development-19-01,Poisson bound,False,,
+development-19-02,Poisson bound,True,2031-07-14 02:00:00,1.0
+development-19-03,Poisson bound,False,,
+development-19-04,Poisson bound,True,2031-07-22 05:00:00,1.0
+development-19-05,Poisson bound,True,2031-07-31 01:00:00,1.0
+development-19-06,Poisson bound,True,2031-08-01 06:00:00,1.0
+development-19-07,Poisson bound,True,2031-08-02 18:00:00,6.0
+development-19-08,Poisson bound,False,,
+development-19-09,Poisson bound,True,2031-08-16 01:00:00,5.0
+development-19-10,Poisson bound,True,2031-08-20 02:00:00,1.0
+development-19-11,Poisson bound,False,,
+development-19-12,Poisson bound,False,,
+development-19-01,Poisson tail,False,,
+development-19-02,Poisson tail,True,2031-07-14 02:00:00,1.0
+development-19-03,Poisson tail,False,,
+development-19-04,Poisson tail,True,2031-07-22 05:00:00,1.0
+development-19-05,Poisson tail,True,2031-07-31 01:00:00,1.0
+development-19-06,Poisson tail,True,2031-08-01 06:00:00,1.0
+development-19-07,Poisson tail,True,2031-08-02 18:00:00,6.0
+development-19-08,Poisson tail,False,,
+development-19-09,Poisson tail,True,2031-08-16 01:00:00,5.0
+development-19-10,Poisson tail,True,2031-08-20 02:00:00,1.0
+development-19-11,Poisson tail,False,,
+development-19-12,Poisson tail,False,,
+development-20-01,CUSUM,False,,
+development-20-02,CUSUM,True,2031-06-11 00:00:00,5.0
+development-20-03,CUSUM,True,2031-06-24 04:00:00,1.0
+development-20-04,CUSUM,True,2031-06-27 18:00:00,2.0
+development-20-05,CUSUM,True,2031-07-03 01:00:00,1.0
+development-20-06,CUSUM,True,2031-07-07 22:00:00,4.0
+development-20-07,CUSUM,False,,
+development-20-08,CUSUM,True,2031-07-20 23:00:00,2.0
+development-20-09,CUSUM,True,2031-07-28 02:00:00,2.0
+development-20-10,CUSUM,True,2031-07-31 07:00:00,1.0
+development-20-11,CUSUM,False,,
+development-20-12,CUSUM,True,2031-08-24 04:00:00,1.0
+development-20-01,Residual,False,,
+development-20-02,Residual,True,2031-06-11 00:00:00,5.0
+development-20-03,Residual,True,2031-06-24 04:00:00,1.0
+development-20-04,Residual,True,2031-06-27 17:00:00,1.0
+development-20-05,Residual,True,2031-07-03 01:00:00,1.0
+development-20-06,Residual,True,2031-07-07 23:00:00,5.0
+development-20-07,Residual,False,,
+development-20-08,Residual,True,2031-07-20 22:00:00,1.0
+development-20-09,Residual,True,2031-07-28 01:00:00,1.0
+development-20-10,Residual,True,2031-07-31 07:00:00,1.0
+development-20-11,Residual,False,,
+development-20-12,Residual,True,2031-08-24 04:00:00,1.0
+development-20-01,Poisson bound,False,,
+development-20-02,Poisson bound,True,2031-06-11 00:00:00,5.0
+development-20-03,Poisson bound,True,2031-06-24 04:00:00,1.0
+development-20-04,Poisson bound,True,2031-06-27 17:00:00,1.0
+development-20-05,Poisson bound,True,2031-07-03 01:00:00,1.0
+development-20-06,Poisson bound,True,2031-07-07 23:00:00,5.0
+development-20-07,Poisson bound,False,,
+development-20-08,Poisson bound,True,2031-07-20 22:00:00,1.0
+development-20-09,Poisson bound,True,2031-07-28 04:00:00,4.0
+development-20-10,Poisson bound,True,2031-07-31 07:00:00,1.0
+development-20-11,Poisson bound,False,,
+development-20-12,Poisson bound,True,2031-08-24 04:00:00,1.0
+development-20-01,Poisson tail,False,,
+development-20-02,Poisson tail,True,2031-06-11 00:00:00,5.0
+development-20-03,Poisson tail,True,2031-06-24 04:00:00,1.0
+development-20-04,Poisson tail,True,2031-06-27 17:00:00,1.0
+development-20-05,Poisson tail,True,2031-07-03 01:00:00,1.0
+development-20-06,Poisson tail,True,2031-07-07 23:00:00,5.0
+development-20-07,Poisson tail,False,,
+development-20-08,Poisson tail,True,2031-07-20 22:00:00,1.0
+development-20-09,Poisson tail,True,2031-07-28 04:00:00,4.0
+development-20-10,Poisson tail,True,2031-07-31 07:00:00,1.0
+development-20-11,Poisson tail,False,,
+development-20-12,Poisson tail,True,2031-08-24 04:00:00,1.0
+validation-01-01,CUSUM,True,2031-09-03 11:00:00,4.0
+validation-01-02,CUSUM,True,2031-09-07 14:00:00,3.0
+validation-01-03,CUSUM,False,,
+validation-01-04,CUSUM,True,2031-09-09 22:00:00,2.0
+validation-01-05,CUSUM,True,2031-09-12 19:00:00,1.0
+validation-01-06,CUSUM,False,,
+validation-01-07,CUSUM,True,2031-09-16 12:00:00,2.0
+validation-01-08,CUSUM,True,2031-09-18 15:00:00,2.0
+validation-01-09,CUSUM,True,2031-09-21 20:00:00,3.0
+validation-01-10,CUSUM,False,,
+validation-01-11,CUSUM,True,2031-09-27 10:00:00,1.0
+validation-01-12,CUSUM,True,2031-09-29 00:00:00,3.0
+validation-01-01,Residual,True,2031-09-03 12:00:00,5.0
+validation-01-02,Residual,True,2031-09-07 13:00:00,2.0
+validation-01-03,Residual,False,,
+validation-01-04,Residual,True,2031-09-09 22:00:00,2.0
+validation-01-05,Residual,True,2031-09-12 19:00:00,1.0
+validation-01-06,Residual,False,,
+validation-01-07,Residual,True,2031-09-16 12:00:00,2.0
+validation-01-08,Residual,True,2031-09-18 14:00:00,1.0
+validation-01-09,Residual,False,,
+validation-01-10,Residual,False,,
+validation-01-11,Residual,True,2031-09-27 10:00:00,1.0
+validation-01-12,Residual,True,2031-09-29 00:00:00,3.0
+validation-01-01,Poisson bound,True,2031-09-03 12:00:00,5.0
+validation-01-02,Poisson bound,True,2031-09-07 13:00:00,2.0
+validation-01-03,Poisson bound,False,,
+validation-01-04,Poisson bound,True,2031-09-09 22:00:00,2.0
+validation-01-05,Poisson bound,True,2031-09-12 19:00:00,1.0
+validation-01-06,Poisson bound,False,,
+validation-01-07,Poisson bound,True,2031-09-16 12:00:00,2.0
+validation-01-08,Poisson bound,True,2031-09-18 14:00:00,1.0
+validation-01-09,Poisson bound,False,,
+validation-01-10,Poisson bound,False,,
+validation-01-11,Poisson bound,True,2031-09-27 10:00:00,1.0
+validation-01-12,Poisson bound,True,2031-09-29 00:00:00,3.0
+validation-01-01,Poisson tail,True,2031-09-03 12:00:00,5.0
+validation-01-02,Poisson tail,True,2031-09-07 13:00:00,2.0
+validation-01-03,Poisson tail,False,,
+validation-01-04,Poisson tail,True,2031-09-09 22:00:00,2.0
+validation-01-05,Poisson tail,True,2031-09-12 19:00:00,1.0
+validation-01-06,Poisson tail,False,,
+validation-01-07,Poisson tail,True,2031-09-16 12:00:00,2.0
+validation-01-08,Poisson tail,True,2031-09-18 14:00:00,1.0
+validation-01-09,Poisson tail,False,,
+validation-01-10,Poisson tail,False,,
+validation-01-11,Poisson tail,True,2031-09-27 10:00:00,1.0
+validation-01-12,Poisson tail,True,2031-09-29 00:00:00,3.0
+validation-02-01,CUSUM,True,2031-09-02 01:00:00,1.0
+validation-02-02,CUSUM,True,2031-09-03 07:00:00,3.0
+validation-02-03,CUSUM,True,2031-09-05 23:00:00,1.0
+validation-02-04,CUSUM,True,2031-09-07 02:00:00,3.0
+validation-02-05,CUSUM,False,,
+validation-02-06,CUSUM,False,,
+validation-02-07,CUSUM,True,2031-09-14 23:00:00,3.0
+validation-02-08,CUSUM,True,2031-09-18 10:00:00,2.0
+validation-02-09,CUSUM,True,2031-09-22 20:00:00,3.0
+validation-02-10,CUSUM,False,,
+validation-02-11,CUSUM,False,,
+validation-02-12,CUSUM,False,,
+validation-02-01,Residual,True,2031-09-02 01:00:00,1.0
+validation-02-02,Residual,True,2031-09-03 08:00:00,4.0
+validation-02-03,Residual,True,2031-09-05 23:00:00,1.0
+validation-02-04,Residual,True,2031-09-07 01:00:00,2.0
+validation-02-05,Residual,False,,
+validation-02-06,Residual,False,,
+validation-02-07,Residual,True,2031-09-14 23:00:00,3.0
+validation-02-08,Residual,True,2031-09-18 10:00:00,2.0
+validation-02-09,Residual,True,2031-09-22 19:00:00,2.0
+validation-02-10,Residual,False,,
+validation-02-11,Residual,False,,
+validation-02-12,Residual,False,,
+validation-02-01,Poisson bound,True,2031-09-02 01:00:00,1.0
+validation-02-02,Poisson bound,True,2031-09-03 09:00:00,5.0
+validation-02-03,Poisson bound,True,2031-09-05 23:00:00,1.0
+validation-02-04,Poisson bound,False,,
+validation-02-05,Poisson bound,False,,
+validation-02-06,Poisson bound,False,,
+validation-02-07,Poisson bound,True,2031-09-14 23:00:00,3.0
+validation-02-08,Poisson bound,True,2031-09-18 10:00:00,2.0
+validation-02-09,Poisson bound,True,2031-09-22 19:00:00,2.0
+validation-02-10,Poisson bound,False,,
+validation-02-11,Poisson bound,False,,
+validation-02-12,Poisson bound,False,,
+validation-02-01,Poisson tail,True,2031-09-02 01:00:00,1.0
+validation-02-02,Poisson tail,True,2031-09-03 09:00:00,5.0
+validation-02-03,Poisson tail,True,2031-09-05 23:00:00,1.0
+validation-02-04,Poisson tail,False,,
+validation-02-05,Poisson tail,False,,
+validation-02-06,Poisson tail,False,,
+validation-02-07,Poisson tail,True,2031-09-14 23:00:00,3.0
+validation-02-08,Poisson tail,True,2031-09-18 10:00:00,2.0
+validation-02-09,Poisson tail,True,2031-09-22 19:00:00,2.0
+validation-02-10,Poisson tail,False,,
+validation-02-11,Poisson tail,False,,
+validation-02-12,Poisson tail,False,,
+validation-03-01,CUSUM,False,,
+validation-03-02,CUSUM,False,,
+validation-03-03,CUSUM,False,,
+validation-03-04,CUSUM,True,2031-09-11 03:00:00,1.0
+validation-03-05,CUSUM,True,2031-09-13 05:00:00,4.0
+validation-03-06,CUSUM,True,2031-09-14 07:00:00,3.0
+validation-03-07,CUSUM,True,2031-09-15 10:00:00,2.0
+validation-03-08,CUSUM,True,2031-09-17 05:00:00,1.0
+validation-03-09,CUSUM,True,2031-09-23 08:00:00,1.0
+validation-03-10,CUSUM,True,2031-09-24 07:00:00,1.0
+validation-03-11,CUSUM,True,2031-09-26 06:00:00,1.0
+validation-03-12,CUSUM,True,2031-09-28 07:00:00,2.0
+validation-03-01,Residual,False,,
+validation-03-02,Residual,True,2031-09-05 12:00:00,1.0
+validation-03-03,Residual,False,,
+validation-03-04,Residual,True,2031-09-11 03:00:00,1.0
+validation-03-05,Residual,True,2031-09-13 05:00:00,4.0
+validation-03-06,Residual,True,2031-09-14 11:00:00,7.0
+validation-03-07,Residual,True,2031-09-15 10:00:00,2.0
+validation-03-08,Residual,True,2031-09-17 05:00:00,1.0
+validation-03-09,Residual,True,2031-09-23 08:00:00,1.0
+validation-03-10,Residual,True,2031-09-24 07:00:00,1.0
+validation-03-11,Residual,True,2031-09-26 06:00:00,1.0
+validation-03-12,Residual,True,2031-09-28 08:00:00,3.0
+validation-03-01,Poisson bound,False,,
+validation-03-02,Poisson bound,True,2031-09-05 12:00:00,1.0
+validation-03-03,Poisson bound,False,,
+validation-03-04,Poisson bound,True,2031-09-11 03:00:00,1.0
+validation-03-05,Poisson bound,True,2031-09-13 06:00:00,5.0
+validation-03-06,Poisson bound,True,2031-09-14 11:00:00,7.0
+validation-03-07,Poisson bound,False,,
+validation-03-08,Poisson bound,True,2031-09-17 05:00:00,1.0
+validation-03-09,Poisson bound,True,2031-09-23 08:00:00,1.0
+validation-03-10,Poisson bound,True,2031-09-24 07:00:00,1.0
+validation-03-11,Poisson bound,True,2031-09-26 06:00:00,1.0
+validation-03-12,Poisson bound,False,,
+validation-03-01,Poisson tail,False,,
+validation-03-02,Poisson tail,True,2031-09-05 12:00:00,1.0
+validation-03-03,Poisson tail,False,,
+validation-03-04,Poisson tail,True,2031-09-11 03:00:00,1.0
+validation-03-05,Poisson tail,True,2031-09-13 06:00:00,5.0
+validation-03-06,Poisson tail,True,2031-09-14 11:00:00,7.0
+validation-03-07,Poisson tail,False,,
+validation-03-08,Poisson tail,True,2031-09-17 05:00:00,1.0
+validation-03-09,Poisson tail,True,2031-09-23 08:00:00,1.0
+validation-03-10,Poisson tail,True,2031-09-24 07:00:00,1.0
+validation-03-11,Poisson tail,True,2031-09-26 06:00:00,1.0
+validation-03-12,Poisson tail,False,,
+validation-04-01,CUSUM,False,,
+validation-04-02,CUSUM,True,2031-09-04 21:00:00,6.0
+validation-04-03,CUSUM,True,2031-09-07 00:00:00,7.0
+validation-04-04,CUSUM,True,2031-09-08 07:00:00,2.0
+validation-04-05,CUSUM,False,,
+validation-04-06,CUSUM,True,2031-09-15 11:00:00,1.0
+validation-04-07,CUSUM,False,,
+validation-04-08,CUSUM,True,2031-09-22 19:00:00,1.0
+validation-04-09,CUSUM,True,2031-09-23 13:00:00,1.0
+validation-04-10,CUSUM,True,2031-09-24 08:00:00,3.0
+validation-04-11,CUSUM,True,2031-09-25 23:00:00,4.0
+validation-04-12,CUSUM,True,2031-09-29 07:00:00,3.0
+validation-04-01,Residual,True,2031-09-03 16:00:00,1.0
+validation-04-02,Residual,True,2031-09-04 16:00:00,1.0
+validation-04-03,Residual,True,2031-09-07 00:00:00,7.0
+validation-04-04,Residual,False,,
+validation-04-05,Residual,True,2031-09-10 08:00:00,1.0
+validation-04-06,Residual,True,2031-09-15 11:00:00,1.0
+validation-04-07,Residual,False,,
+validation-04-08,Residual,True,2031-09-22 19:00:00,1.0
+validation-04-09,Residual,True,2031-09-23 13:00:00,1.0
+validation-04-10,Residual,True,2031-09-24 08:00:00,3.0
+validation-04-11,Residual,False,,
+validation-04-12,Residual,True,2031-09-29 07:00:00,3.0
+validation-04-01,Poisson bound,True,2031-09-03 16:00:00,1.0
+validation-04-02,Poisson bound,True,2031-09-04 16:00:00,1.0
+validation-04-03,Poisson bound,True,2031-09-07 00:00:00,7.0
+validation-04-04,Poisson bound,False,,
+validation-04-05,Poisson bound,False,,
+validation-04-06,Poisson bound,True,2031-09-15 11:00:00,1.0
+validation-04-07,Poisson bound,False,,
+validation-04-08,Poisson bound,True,2031-09-22 19:00:00,1.0
+validation-04-09,Poisson bound,True,2031-09-23 13:00:00,1.0
+validation-04-10,Poisson bound,True,2031-09-24 08:00:00,3.0
+validation-04-11,Poisson bound,False,,
+validation-04-12,Poisson bound,True,2031-09-29 07:00:00,3.0
+validation-04-01,Poisson tail,True,2031-09-03 16:00:00,1.0
+validation-04-02,Poisson tail,True,2031-09-04 16:00:00,1.0
+validation-04-03,Poisson tail,True,2031-09-07 00:00:00,7.0
+validation-04-04,Poisson tail,False,,
+validation-04-05,Poisson tail,False,,
+validation-04-06,Poisson tail,True,2031-09-15 11:00:00,1.0
+validation-04-07,Poisson tail,False,,
+validation-04-08,Poisson tail,True,2031-09-22 19:00:00,1.0
+validation-04-09,Poisson tail,True,2031-09-23 13:00:00,1.0
+validation-04-10,Poisson tail,True,2031-09-24 08:00:00,3.0
+validation-04-11,Poisson tail,False,,
+validation-04-12,Poisson tail,True,2031-09-29 07:00:00,3.0
+validation-05-01,CUSUM,True,2031-09-05 05:00:00,1.0
+validation-05-02,CUSUM,True,2031-09-05 22:00:00,4.0
+validation-05-03,CUSUM,False,,
+validation-05-04,CUSUM,False,,
+validation-05-05,CUSUM,False,,
+validation-05-06,CUSUM,True,2031-09-16 08:00:00,4.0
+validation-05-07,CUSUM,True,2031-09-21 21:00:00,1.0
+validation-05-08,CUSUM,True,2031-09-23 02:00:00,1.0
+validation-05-09,CUSUM,False,,
+validation-05-10,CUSUM,True,2031-09-26 13:00:00,1.0
+validation-05-11,CUSUM,False,,
+validation-05-12,CUSUM,True,2031-09-29 23:00:00,3.0
+validation-05-01,Residual,True,2031-09-05 05:00:00,1.0
+validation-05-02,Residual,True,2031-09-05 22:00:00,4.0
+validation-05-03,Residual,False,,
+validation-05-04,Residual,True,2031-09-09 18:00:00,1.0
+validation-05-05,Residual,False,,
+validation-05-06,Residual,True,2031-09-16 07:00:00,3.0
+validation-05-07,Residual,True,2031-09-21 22:00:00,2.0
+validation-05-08,Residual,True,2031-09-23 02:00:00,1.0
+validation-05-09,Residual,False,,
+validation-05-10,Residual,True,2031-09-26 13:00:00,1.0
+validation-05-11,Residual,False,,
+validation-05-12,Residual,True,2031-09-29 23:00:00,3.0
+validation-05-01,Poisson bound,True,2031-09-05 05:00:00,1.0
+validation-05-02,Poisson bound,True,2031-09-05 22:00:00,4.0
+validation-05-03,Poisson bound,False,,
+validation-05-04,Poisson bound,True,2031-09-09 18:00:00,1.0
+validation-05-05,Poisson bound,False,,
+validation-05-06,Poisson bound,True,2031-09-16 07:00:00,3.0
+validation-05-07,Poisson bound,True,2031-09-21 22:00:00,2.0
+validation-05-08,Poisson bound,True,2031-09-23 02:00:00,1.0
+validation-05-09,Poisson bound,False,,
+validation-05-10,Poisson bound,True,2031-09-26 13:00:00,1.0
+validation-05-11,Poisson bound,False,,
+validation-05-12,Poisson bound,True,2031-09-29 23:00:00,3.0
+validation-05-01,Poisson tail,True,2031-09-05 05:00:00,1.0
+validation-05-02,Poisson tail,True,2031-09-05 22:00:00,4.0
+validation-05-03,Poisson tail,False,,
+validation-05-04,Poisson tail,True,2031-09-09 18:00:00,1.0
+validation-05-05,Poisson tail,False,,
+validation-05-06,Poisson tail,True,2031-09-16 07:00:00,3.0
+validation-05-07,Poisson tail,True,2031-09-21 22:00:00,2.0
+validation-05-08,Poisson tail,True,2031-09-23 02:00:00,1.0
+validation-05-09,Poisson tail,False,,
+validation-05-10,Poisson tail,True,2031-09-26 13:00:00,1.0
+validation-05-11,Poisson tail,False,,
+validation-05-12,Poisson tail,True,2031-09-29 23:00:00,3.0
+validation-06-01,CUSUM,False,,
+validation-06-02,CUSUM,True,2031-09-05 22:00:00,3.0
+validation-06-03,CUSUM,True,2031-09-07 01:00:00,1.0
+validation-06-04,CUSUM,True,2031-09-08 12:00:00,1.0
+validation-06-05,CUSUM,True,2031-09-13 01:00:00,2.0
+validation-06-06,CUSUM,True,2031-09-17 00:00:00,1.0
+validation-06-07,CUSUM,False,,
+validation-06-08,CUSUM,True,2031-09-18 21:00:00,1.0
+validation-06-09,CUSUM,True,2031-09-23 13:00:00,5.0
+validation-06-10,CUSUM,True,2031-09-25 07:00:00,1.0
+validation-06-11,CUSUM,True,2031-09-26 00:00:00,4.0
+validation-06-12,CUSUM,True,2031-09-28 01:00:00,4.0
+validation-06-01,Residual,False,,
+validation-06-02,Residual,True,2031-09-05 22:00:00,3.0
+validation-06-03,Residual,True,2031-09-07 01:00:00,1.0
+validation-06-04,Residual,True,2031-09-08 12:00:00,1.0
+validation-06-05,Residual,True,2031-09-13 00:00:00,1.0
+validation-06-06,Residual,True,2031-09-17 00:00:00,1.0
+validation-06-07,Residual,False,,
+validation-06-08,Residual,True,2031-09-18 21:00:00,1.0
+validation-06-09,Residual,True,2031-09-23 12:00:00,4.0
+validation-06-10,Residual,True,2031-09-25 07:00:00,1.0
+validation-06-11,Residual,True,2031-09-26 00:00:00,4.0
+validation-06-12,Residual,True,2031-09-28 01:00:00,4.0
+validation-06-01,Poisson bound,False,,
+validation-06-02,Poisson bound,True,2031-09-05 22:00:00,3.0
+validation-06-03,Poisson bound,True,2031-09-07 01:00:00,1.0
+validation-06-04,Poisson bound,True,2031-09-08 12:00:00,1.0
+validation-06-05,Poisson bound,False,,
+validation-06-06,Poisson bound,True,2031-09-17 00:00:00,1.0
+validation-06-07,Poisson bound,False,,
+validation-06-08,Poisson bound,True,2031-09-18 21:00:00,1.0
+validation-06-09,Poisson bound,True,2031-09-23 12:00:00,4.0
+validation-06-10,Poisson bound,True,2031-09-25 07:00:00,1.0
+validation-06-11,Poisson bound,True,2031-09-26 00:00:00,4.0
+validation-06-12,Poisson bound,True,2031-09-28 01:00:00,4.0
+validation-06-01,Poisson tail,False,,
+validation-06-02,Poisson tail,True,2031-09-05 22:00:00,3.0
+validation-06-03,Poisson tail,True,2031-09-07 01:00:00,1.0
+validation-06-04,Poisson tail,True,2031-09-08 12:00:00,1.0
+validation-06-05,Poisson tail,False,,
+validation-06-06,Poisson tail,True,2031-09-17 00:00:00,1.0
+validation-06-07,Poisson tail,False,,
+validation-06-08,Poisson tail,True,2031-09-18 21:00:00,1.0
+validation-06-09,Poisson tail,True,2031-09-23 12:00:00,4.0
+validation-06-10,Poisson tail,True,2031-09-25 07:00:00,1.0
+validation-06-11,Poisson tail,True,2031-09-26 00:00:00,4.0
+validation-06-12,Poisson tail,True,2031-09-28 01:00:00,4.0
+validation-07-01,CUSUM,True,2031-09-04 01:00:00,1.0
+validation-07-02,CUSUM,True,2031-09-04 23:00:00,4.0
+validation-07-03,CUSUM,True,2031-09-10 09:00:00,4.0
+validation-07-04,CUSUM,True,2031-09-11 13:00:00,2.0
+validation-07-05,CUSUM,True,2031-09-14 07:00:00,1.0
+validation-07-06,CUSUM,True,2031-09-16 00:00:00,1.0
+validation-07-07,CUSUM,True,2031-09-18 04:00:00,3.0
+validation-07-08,CUSUM,False,,
+validation-07-09,CUSUM,False,,
+validation-07-10,CUSUM,False,,
+validation-07-11,CUSUM,True,2031-09-25 03:00:00,4.0
+validation-07-12,CUSUM,True,2031-09-25 20:00:00,1.0
+validation-07-01,Residual,True,2031-09-04 01:00:00,1.0
+validation-07-02,Residual,True,2031-09-05 00:00:00,5.0
+validation-07-03,Residual,True,2031-09-10 09:00:00,4.0
+validation-07-04,Residual,True,2031-09-11 12:00:00,1.0
+validation-07-05,Residual,True,2031-09-14 07:00:00,1.0
+validation-07-06,Residual,True,2031-09-16 00:00:00,1.0
+validation-07-07,Residual,True,2031-09-18 05:00:00,4.0
+validation-07-08,Residual,False,,
+validation-07-09,Residual,False,,
+validation-07-10,Residual,False,,
+validation-07-11,Residual,True,2031-09-25 03:00:00,4.0
+validation-07-12,Residual,True,2031-09-25 20:00:00,1.0
+validation-07-01,Poisson bound,True,2031-09-04 01:00:00,1.0
+validation-07-02,Poisson bound,True,2031-09-05 00:00:00,5.0
+validation-07-03,Poisson bound,True,2031-09-10 09:00:00,4.0
+validation-07-04,Poisson bound,True,2031-09-11 12:00:00,1.0
+validation-07-05,Poisson bound,True,2031-09-14 07:00:00,1.0
+validation-07-06,Poisson bound,True,2031-09-16 00:00:00,1.0
+validation-07-07,Poisson bound,True,2031-09-18 06:00:00,5.0
+validation-07-08,Poisson bound,False,,
+validation-07-09,Poisson bound,False,,
+validation-07-10,Poisson bound,False,,
+validation-07-11,Poisson bound,True,2031-09-25 04:00:00,5.0
+validation-07-12,Poisson bound,True,2031-09-25 20:00:00,1.0
+validation-07-01,Poisson tail,True,2031-09-04 01:00:00,1.0
+validation-07-02,Poisson tail,True,2031-09-05 00:00:00,5.0
+validation-07-03,Poisson tail,True,2031-09-10 09:00:00,4.0
+validation-07-04,Poisson tail,True,2031-09-11 12:00:00,1.0
+validation-07-05,Poisson tail,True,2031-09-14 07:00:00,1.0
+validation-07-06,Poisson tail,True,2031-09-16 00:00:00,1.0
+validation-07-07,Poisson tail,True,2031-09-18 06:00:00,5.0
+validation-07-08,Poisson tail,False,,
+validation-07-09,Poisson tail,False,,
+validation-07-10,Poisson tail,False,,
+validation-07-11,Poisson tail,True,2031-09-25 04:00:00,5.0
+validation-07-12,Poisson tail,True,2031-09-25 20:00:00,1.0
+validation-08-01,CUSUM,True,2031-09-03 04:00:00,2.0
+validation-08-02,CUSUM,False,,
+validation-08-03,CUSUM,True,2031-09-06 06:00:00,1.0
+validation-08-04,CUSUM,True,2031-09-08 06:00:00,1.0
+validation-08-05,CUSUM,True,2031-09-10 22:00:00,5.0
+validation-08-06,CUSUM,True,2031-09-12 03:00:00,3.0
+validation-08-07,CUSUM,True,2031-09-17 21:00:00,6.0
+validation-08-08,CUSUM,False,,
+validation-08-09,CUSUM,False,,
+validation-08-10,CUSUM,True,2031-09-27 06:00:00,1.0
+validation-08-11,CUSUM,True,2031-09-28 20:00:00,5.0
+validation-08-12,CUSUM,True,2031-09-29 22:00:00,1.0
+validation-08-01,Residual,True,2031-09-03 03:00:00,1.0
+validation-08-02,Residual,False,,
+validation-08-03,Residual,True,2031-09-06 06:00:00,1.0
+validation-08-04,Residual,True,2031-09-08 06:00:00,1.0
+validation-08-05,Residual,True,2031-09-10 22:00:00,5.0
+validation-08-06,Residual,True,2031-09-12 05:00:00,5.0
+validation-08-07,Residual,False,,
+validation-08-08,Residual,False,,
+validation-08-09,Residual,False,,
+validation-08-10,Residual,True,2031-09-27 06:00:00,1.0
+validation-08-11,Residual,True,2031-09-28 16:00:00,1.0
+validation-08-12,Residual,True,2031-09-29 22:00:00,1.0
+validation-08-01,Poisson bound,True,2031-09-03 04:00:00,2.0
+validation-08-02,Poisson bound,False,,
+validation-08-03,Poisson bound,True,2031-09-06 06:00:00,1.0
+validation-08-04,Poisson bound,True,2031-09-08 06:00:00,1.0
+validation-08-05,Poisson bound,True,2031-09-10 22:00:00,5.0
+validation-08-06,Poisson bound,True,2031-09-12 06:00:00,6.0
+validation-08-07,Poisson bound,False,,
+validation-08-08,Poisson bound,False,,
+validation-08-09,Poisson bound,False,,
+validation-08-10,Poisson bound,True,2031-09-27 06:00:00,1.0
+validation-08-11,Poisson bound,True,2031-09-28 16:00:00,1.0
+validation-08-12,Poisson bound,True,2031-09-29 22:00:00,1.0
+validation-08-01,Poisson tail,True,2031-09-03 04:00:00,2.0
+validation-08-02,Poisson tail,False,,
+validation-08-03,Poisson tail,True,2031-09-06 06:00:00,1.0
+validation-08-04,Poisson tail,True,2031-09-08 06:00:00,1.0
+validation-08-05,Poisson tail,True,2031-09-10 22:00:00,5.0
+validation-08-06,Poisson tail,True,2031-09-12 06:00:00,6.0
+validation-08-07,Poisson tail,False,,
+validation-08-08,Poisson tail,False,,
+validation-08-09,Poisson tail,False,,
+validation-08-10,Poisson tail,True,2031-09-27 06:00:00,1.0
+validation-08-11,Poisson tail,True,2031-09-28 16:00:00,1.0
+validation-08-12,Poisson tail,True,2031-09-29 22:00:00,1.0
+validation-09-01,CUSUM,True,2031-09-03 22:00:00,4.0
+validation-09-02,CUSUM,True,2031-09-07 20:00:00,5.0
+validation-09-03,CUSUM,True,2031-09-10 04:00:00,2.0
+validation-09-04,CUSUM,True,2031-09-13 06:00:00,1.0
+validation-09-05,CUSUM,True,2031-09-18 03:00:00,1.0
+validation-09-06,CUSUM,True,2031-09-19 09:00:00,5.0
+validation-09-07,CUSUM,False,,
+validation-09-08,CUSUM,True,2031-09-23 17:00:00,1.0
+validation-09-09,CUSUM,True,2031-09-25 13:00:00,1.0
+validation-09-10,CUSUM,False,,
+validation-09-11,CUSUM,False,,
+validation-09-12,CUSUM,True,2031-09-29 23:00:00,4.0
+validation-09-01,Residual,False,,
+validation-09-02,Residual,True,2031-09-07 20:00:00,5.0
+validation-09-03,Residual,False,,
+validation-09-04,Residual,True,2031-09-13 06:00:00,1.0
+validation-09-05,Residual,True,2031-09-18 03:00:00,1.0
+validation-09-06,Residual,False,,
+validation-09-07,Residual,False,,
+validation-09-08,Residual,True,2031-09-23 17:00:00,1.0
+validation-09-09,Residual,True,2031-09-25 13:00:00,1.0
+validation-09-10,Residual,False,,
+validation-09-11,Residual,False,,
+validation-09-12,Residual,True,2031-09-29 23:00:00,4.0
+validation-09-01,Poisson bound,False,,
+validation-09-02,Poisson bound,True,2031-09-07 20:00:00,5.0
+validation-09-03,Poisson bound,False,,
+validation-09-04,Poisson bound,True,2031-09-13 06:00:00,1.0
+validation-09-05,Poisson bound,True,2031-09-18 03:00:00,1.0
+validation-09-06,Poisson bound,False,,
+validation-09-07,Poisson bound,False,,
+validation-09-08,Poisson bound,True,2031-09-23 17:00:00,1.0
+validation-09-09,Poisson bound,True,2031-09-25 13:00:00,1.0
+validation-09-10,Poisson bound,False,,
+validation-09-11,Poisson bound,False,,
+validation-09-12,Poisson bound,True,2031-09-29 23:00:00,4.0
+validation-09-01,Poisson tail,False,,
+validation-09-02,Poisson tail,True,2031-09-07 20:00:00,5.0
+validation-09-03,Poisson tail,False,,
+validation-09-04,Poisson tail,True,2031-09-13 06:00:00,1.0
+validation-09-05,Poisson tail,True,2031-09-18 03:00:00,1.0
+validation-09-06,Poisson tail,False,,
+validation-09-07,Poisson tail,False,,
+validation-09-08,Poisson tail,True,2031-09-23 17:00:00,1.0
+validation-09-09,Poisson tail,True,2031-09-25 13:00:00,1.0
+validation-09-10,Poisson tail,False,,
+validation-09-11,Poisson tail,False,,
+validation-09-12,Poisson tail,True,2031-09-29 23:00:00,4.0
+validation-10-01,CUSUM,False,,
+validation-10-02,CUSUM,True,2031-09-03 06:00:00,1.0
+validation-10-03,CUSUM,False,,
+validation-10-04,CUSUM,True,2031-09-06 00:00:00,3.0
+validation-10-05,CUSUM,True,2031-09-09 21:00:00,2.0
+validation-10-06,CUSUM,True,2031-09-11 22:00:00,5.0
+validation-10-07,CUSUM,True,2031-09-16 02:00:00,4.0
+validation-10-08,CUSUM,True,2031-09-19 00:00:00,2.0
+validation-10-09,CUSUM,True,2031-09-20 10:00:00,1.0
+validation-10-10,CUSUM,True,2031-09-22 20:00:00,1.0
+validation-10-11,CUSUM,False,,
+validation-10-12,CUSUM,True,2031-09-27 06:00:00,3.0
+validation-10-01,Residual,False,,
+validation-10-02,Residual,True,2031-09-03 06:00:00,1.0
+validation-10-03,Residual,False,,
+validation-10-04,Residual,False,,
+validation-10-05,Residual,True,2031-09-09 21:00:00,2.0
+validation-10-06,Residual,True,2031-09-11 22:00:00,5.0
+validation-10-07,Residual,True,2031-09-16 02:00:00,4.0
+validation-10-08,Residual,True,2031-09-19 00:00:00,2.0
+validation-10-09,Residual,True,2031-09-20 10:00:00,1.0
+validation-10-10,Residual,True,2031-09-23 00:00:00,5.0
+validation-10-11,Residual,False,,
+validation-10-12,Residual,True,2031-09-27 07:00:00,4.0
+validation-10-01,Poisson bound,False,,
+validation-10-02,Poisson bound,True,2031-09-03 06:00:00,1.0
+validation-10-03,Poisson bound,False,,
+validation-10-04,Poisson bound,False,,
+validation-10-05,Poisson bound,True,2031-09-09 21:00:00,2.0
+validation-10-06,Poisson bound,True,2031-09-11 22:00:00,5.0
+validation-10-07,Poisson bound,True,2031-09-16 03:00:00,5.0
+validation-10-08,Poisson bound,True,2031-09-19 00:00:00,2.0
+validation-10-09,Poisson bound,True,2031-09-20 10:00:00,1.0
+validation-10-10,Poisson bound,True,2031-09-23 00:00:00,5.0
+validation-10-11,Poisson bound,False,,
+validation-10-12,Poisson bound,True,2031-09-27 07:00:00,4.0
+validation-10-01,Poisson tail,False,,
+validation-10-02,Poisson tail,True,2031-09-03 06:00:00,1.0
+validation-10-03,Poisson tail,False,,
+validation-10-04,Poisson tail,False,,
+validation-10-05,Poisson tail,True,2031-09-09 21:00:00,2.0
+validation-10-06,Poisson tail,True,2031-09-11 22:00:00,5.0
+validation-10-07,Poisson tail,True,2031-09-16 03:00:00,5.0
+validation-10-08,Poisson tail,True,2031-09-19 00:00:00,2.0
+validation-10-09,Poisson tail,True,2031-09-20 10:00:00,1.0
+validation-10-10,Poisson tail,True,2031-09-23 00:00:00,5.0
+validation-10-11,Poisson tail,False,,
+validation-10-12,Poisson tail,True,2031-09-27 07:00:00,4.0
+validation-11-01,CUSUM,True,2031-09-03 09:00:00,3.0
+validation-11-02,CUSUM,False,,
+validation-11-03,CUSUM,True,2031-09-06 02:00:00,1.0
+validation-11-04,CUSUM,True,2031-09-10 00:00:00,4.0
+validation-11-05,CUSUM,False,,
+validation-11-06,CUSUM,False,,
+validation-11-07,CUSUM,True,2031-09-15 11:00:00,1.0
+validation-11-08,CUSUM,True,2031-09-17 02:00:00,2.0
+validation-11-09,CUSUM,True,2031-09-18 03:00:00,2.0
+validation-11-10,CUSUM,True,2031-09-19 16:00:00,2.0
+validation-11-11,CUSUM,True,2031-09-22 23:00:00,3.0
+validation-11-12,CUSUM,True,2031-09-27 18:00:00,2.0
+validation-11-01,Residual,True,2031-09-03 09:00:00,3.0
+validation-11-02,Residual,False,,
+validation-11-03,Residual,True,2031-09-06 02:00:00,1.0
+validation-11-04,Residual,True,2031-09-10 00:00:00,4.0
+validation-11-05,Residual,False,,
+validation-11-06,Residual,False,,
+validation-11-07,Residual,True,2031-09-15 11:00:00,1.0
+validation-11-08,Residual,True,2031-09-17 02:00:00,2.0
+validation-11-09,Residual,True,2031-09-18 02:00:00,1.0
+validation-11-10,Residual,True,2031-09-19 18:00:00,4.0
+validation-11-11,Residual,True,2031-09-23 00:00:00,4.0
+validation-11-12,Residual,True,2031-09-27 17:00:00,1.0
+validation-11-01,Poisson bound,True,2031-09-03 09:00:00,3.0
+validation-11-02,Poisson bound,False,,
+validation-11-03,Poisson bound,True,2031-09-06 02:00:00,1.0
+validation-11-04,Poisson bound,True,2031-09-10 00:00:00,4.0
+validation-11-05,Poisson bound,False,,
+validation-11-06,Poisson bound,False,,
+validation-11-07,Poisson bound,True,2031-09-15 11:00:00,1.0
+validation-11-08,Poisson bound,True,2031-09-17 02:00:00,2.0
+validation-11-09,Poisson bound,True,2031-09-18 07:00:00,6.0
+validation-11-10,Poisson bound,True,2031-09-19 18:00:00,4.0
+validation-11-11,Poisson bound,True,2031-09-23 01:00:00,5.0
+validation-11-12,Poisson bound,True,2031-09-27 17:00:00,1.0
+validation-11-01,Poisson tail,True,2031-09-03 09:00:00,3.0
+validation-11-02,Poisson tail,False,,
+validation-11-03,Poisson tail,True,2031-09-06 02:00:00,1.0
+validation-11-04,Poisson tail,True,2031-09-10 00:00:00,4.0
+validation-11-05,Poisson tail,False,,
+validation-11-06,Poisson tail,False,,
+validation-11-07,Poisson tail,True,2031-09-15 11:00:00,1.0
+validation-11-08,Poisson tail,True,2031-09-17 02:00:00,2.0
+validation-11-09,Poisson tail,True,2031-09-18 07:00:00,6.0
+validation-11-10,Poisson tail,True,2031-09-19 18:00:00,4.0
+validation-11-11,Poisson tail,True,2031-09-23 01:00:00,5.0
+validation-11-12,Poisson tail,True,2031-09-27 17:00:00,1.0
+validation-12-01,CUSUM,True,2031-09-01 21:00:00,5.0
+validation-12-02,CUSUM,True,2031-09-03 14:00:00,1.0
+validation-12-03,CUSUM,True,2031-09-07 07:00:00,2.0
+validation-12-04,CUSUM,True,2031-09-08 13:00:00,5.0
+validation-12-05,CUSUM,True,2031-09-13 06:00:00,1.0
+validation-12-06,CUSUM,True,2031-09-15 20:00:00,2.0
+validation-12-07,CUSUM,True,2031-09-17 09:00:00,5.0
+validation-12-08,CUSUM,True,2031-09-18 02:00:00,1.0
+validation-12-09,CUSUM,True,2031-09-21 18:00:00,2.0
+validation-12-10,CUSUM,True,2031-09-22 20:00:00,1.0
+validation-12-11,CUSUM,True,2031-09-25 05:00:00,2.0
+validation-12-12,CUSUM,True,2031-09-26 16:00:00,4.0
+validation-12-01,Residual,True,2031-09-01 22:00:00,6.0
+validation-12-02,Residual,True,2031-09-03 14:00:00,1.0
+validation-12-03,Residual,True,2031-09-07 07:00:00,2.0
+validation-12-04,Residual,True,2031-09-08 15:00:00,7.0
+validation-12-05,Residual,True,2031-09-13 06:00:00,1.0
+validation-12-06,Residual,True,2031-09-15 19:00:00,1.0
+validation-12-07,Residual,True,2031-09-17 09:00:00,5.0
+validation-12-08,Residual,True,2031-09-18 02:00:00,1.0
+validation-12-09,Residual,True,2031-09-21 17:00:00,1.0
+validation-12-10,Residual,False,,
+validation-12-11,Residual,True,2031-09-25 05:00:00,2.0
+validation-12-12,Residual,False,,
+validation-12-01,Poisson bound,True,2031-09-01 22:00:00,6.0
+validation-12-02,Poisson bound,True,2031-09-03 14:00:00,1.0
+validation-12-03,Poisson bound,True,2031-09-07 07:00:00,2.0
+validation-12-04,Poisson bound,True,2031-09-08 15:00:00,7.0
+validation-12-05,Poisson bound,True,2031-09-13 06:00:00,1.0
+validation-12-06,Poisson bound,True,2031-09-15 19:00:00,1.0
+validation-12-07,Poisson bound,True,2031-09-17 09:00:00,5.0
+validation-12-08,Poisson bound,True,2031-09-18 02:00:00,1.0
+validation-12-09,Poisson bound,True,2031-09-21 17:00:00,1.0
+validation-12-10,Poisson bound,False,,
+validation-12-11,Poisson bound,False,,
+validation-12-12,Poisson bound,False,,
+validation-12-01,Poisson tail,True,2031-09-01 22:00:00,6.0
+validation-12-02,Poisson tail,True,2031-09-03 14:00:00,1.0
+validation-12-03,Poisson tail,True,2031-09-07 07:00:00,2.0
+validation-12-04,Poisson tail,True,2031-09-08 15:00:00,7.0
+validation-12-05,Poisson tail,True,2031-09-13 06:00:00,1.0
+validation-12-06,Poisson tail,True,2031-09-15 19:00:00,1.0
+validation-12-07,Poisson tail,True,2031-09-17 09:00:00,5.0
+validation-12-08,Poisson tail,True,2031-09-18 02:00:00,1.0
+validation-12-09,Poisson tail,True,2031-09-21 17:00:00,1.0
+validation-12-10,Poisson tail,False,,
+validation-12-11,Poisson tail,False,,
+validation-12-12,Poisson tail,False,,
+validation-13-01,CUSUM,True,2031-09-02 17:00:00,5.0
+validation-13-02,CUSUM,True,2031-09-03 13:00:00,3.0
+validation-13-03,CUSUM,True,2031-09-06 06:00:00,1.0
+validation-13-04,CUSUM,True,2031-09-08 11:00:00,2.0
+validation-13-05,CUSUM,False,,
+validation-13-06,CUSUM,True,2031-09-11 18:00:00,5.0
+validation-13-07,CUSUM,False,,
+validation-13-08,CUSUM,True,2031-09-16 02:00:00,1.0
+validation-13-09,CUSUM,False,,
+validation-13-10,CUSUM,False,,
+validation-13-11,CUSUM,True,2031-09-21 23:00:00,1.0
+validation-13-12,CUSUM,True,2031-09-29 23:00:00,2.0
+validation-13-01,Residual,True,2031-09-02 17:00:00,5.0
+validation-13-02,Residual,False,,
+validation-13-03,Residual,True,2031-09-06 06:00:00,1.0
+validation-13-04,Residual,True,2031-09-08 10:00:00,1.0
+validation-13-05,Residual,False,,
+validation-13-06,Residual,True,2031-09-11 18:00:00,5.0
+validation-13-07,Residual,False,,
+validation-13-08,Residual,True,2031-09-16 02:00:00,1.0
+validation-13-09,Residual,False,,
+validation-13-10,Residual,True,2031-09-20 02:00:00,1.0
+validation-13-11,Residual,True,2031-09-21 23:00:00,1.0
+validation-13-12,Residual,True,2031-09-29 23:00:00,2.0
+validation-13-01,Poisson bound,True,2031-09-02 17:00:00,5.0
+validation-13-02,Poisson bound,False,,
+validation-13-03,Poisson bound,True,2031-09-06 06:00:00,1.0
+validation-13-04,Poisson bound,True,2031-09-08 10:00:00,1.0
+validation-13-05,Poisson bound,False,,
+validation-13-06,Poisson bound,True,2031-09-11 18:00:00,5.0
+validation-13-07,Poisson bound,False,,
+validation-13-08,Poisson bound,True,2031-09-16 02:00:00,1.0
+validation-13-09,Poisson bound,False,,
+validation-13-10,Poisson bound,False,,
+validation-13-11,Poisson bound,True,2031-09-21 23:00:00,1.0
+validation-13-12,Poisson bound,True,2031-09-29 23:00:00,2.0
+validation-13-01,Poisson tail,True,2031-09-02 17:00:00,5.0
+validation-13-02,Poisson tail,False,,
+validation-13-03,Poisson tail,True,2031-09-06 06:00:00,1.0
+validation-13-04,Poisson tail,True,2031-09-08 10:00:00,1.0
+validation-13-05,Poisson tail,False,,
+validation-13-06,Poisson tail,True,2031-09-11 18:00:00,5.0
+validation-13-07,Poisson tail,False,,
+validation-13-08,Poisson tail,True,2031-09-16 02:00:00,1.0
+validation-13-09,Poisson tail,False,,
+validation-13-10,Poisson tail,False,,
+validation-13-11,Poisson tail,True,2031-09-21 23:00:00,1.0
+validation-13-12,Poisson tail,True,2031-09-29 23:00:00,2.0
+validation-14-01,CUSUM,True,2031-09-06 04:00:00,2.0
+validation-14-02,CUSUM,True,2031-09-10 15:00:00,1.0
+validation-14-03,CUSUM,True,2031-09-11 06:00:00,1.0
+validation-14-04,CUSUM,False,,
+validation-14-05,CUSUM,True,2031-09-14 16:00:00,5.0
+validation-14-06,CUSUM,True,2031-09-19 05:00:00,1.0
+validation-14-07,CUSUM,False,,
+validation-14-08,CUSUM,True,2031-09-22 19:00:00,2.0
+validation-14-09,CUSUM,True,2031-09-25 04:00:00,3.0
+validation-14-10,CUSUM,False,,
+validation-14-11,CUSUM,False,,
+validation-14-12,CUSUM,True,2031-09-29 23:00:00,2.0
+validation-14-01,Residual,True,2031-09-06 05:00:00,3.0
+validation-14-02,Residual,True,2031-09-10 15:00:00,1.0
+validation-14-03,Residual,True,2031-09-11 06:00:00,1.0
+validation-14-04,Residual,False,,
+validation-14-05,Residual,True,2031-09-14 16:00:00,5.0
+validation-14-06,Residual,True,2031-09-19 05:00:00,1.0
+validation-14-07,Residual,False,,
+validation-14-08,Residual,True,2031-09-22 18:00:00,1.0
+validation-14-09,Residual,True,2031-09-25 04:00:00,3.0
+validation-14-10,Residual,False,,
+validation-14-11,Residual,False,,
+validation-14-12,Residual,True,2031-09-29 23:00:00,2.0
+validation-14-01,Poisson bound,True,2031-09-06 05:00:00,3.0
+validation-14-02,Poisson bound,True,2031-09-10 15:00:00,1.0
+validation-14-03,Poisson bound,True,2031-09-11 06:00:00,1.0
+validation-14-04,Poisson bound,False,,
+validation-14-05,Poisson bound,True,2031-09-14 16:00:00,5.0
+validation-14-06,Poisson bound,True,2031-09-19 05:00:00,1.0
+validation-14-07,Poisson bound,False,,
+validation-14-08,Poisson bound,True,2031-09-22 18:00:00,1.0
+validation-14-09,Poisson bound,True,2031-09-25 04:00:00,3.0
+validation-14-10,Poisson bound,False,,
+validation-14-11,Poisson bound,False,,
+validation-14-12,Poisson bound,True,2031-09-29 23:00:00,2.0
+validation-14-01,Poisson tail,True,2031-09-06 05:00:00,3.0
+validation-14-02,Poisson tail,True,2031-09-10 15:00:00,1.0
+validation-14-03,Poisson tail,True,2031-09-11 06:00:00,1.0
+validation-14-04,Poisson tail,False,,
+validation-14-05,Poisson tail,True,2031-09-14 16:00:00,5.0
+validation-14-06,Poisson tail,True,2031-09-19 05:00:00,1.0
+validation-14-07,Poisson tail,False,,
+validation-14-08,Poisson tail,True,2031-09-22 18:00:00,1.0
+validation-14-09,Poisson tail,True,2031-09-25 04:00:00,3.0
+validation-14-10,Poisson tail,False,,
+validation-14-11,Poisson tail,False,,
+validation-14-12,Poisson tail,True,2031-09-29 23:00:00,2.0
+validation-15-01,CUSUM,True,2031-09-02 17:00:00,1.0
+validation-15-02,CUSUM,True,2031-09-03 12:00:00,2.0
+validation-15-03,CUSUM,False,,
+validation-15-04,CUSUM,False,,
+validation-15-05,CUSUM,True,2031-09-08 00:00:00,1.0
+validation-15-06,CUSUM,True,2031-09-10 00:00:00,2.0
+validation-15-07,CUSUM,True,2031-09-11 03:00:00,1.0
+validation-15-08,CUSUM,False,,
+validation-15-09,CUSUM,True,2031-09-15 18:00:00,4.0
+validation-15-10,CUSUM,True,2031-09-19 23:00:00,4.0
+validation-15-11,CUSUM,True,2031-09-23 18:00:00,2.0
+validation-15-12,CUSUM,True,2031-09-29 21:00:00,6.0
+validation-15-01,Residual,True,2031-09-02 17:00:00,1.0
+validation-15-02,Residual,True,2031-09-03 11:00:00,1.0
+validation-15-03,Residual,True,2031-09-04 13:00:00,1.0
+validation-15-04,Residual,False,,
+validation-15-05,Residual,True,2031-09-08 00:00:00,1.0
+validation-15-06,Residual,True,2031-09-10 00:00:00,2.0
+validation-15-07,Residual,True,2031-09-11 03:00:00,1.0
+validation-15-08,Residual,False,,
+validation-15-09,Residual,False,,
+validation-15-10,Residual,True,2031-09-20 00:00:00,5.0
+validation-15-11,Residual,True,2031-09-23 17:00:00,1.0
+validation-15-12,Residual,True,2031-09-29 18:00:00,3.0
+validation-15-01,Poisson bound,True,2031-09-02 17:00:00,1.0
+validation-15-02,Poisson bound,True,2031-09-03 11:00:00,1.0
+validation-15-03,Poisson bound,True,2031-09-04 13:00:00,1.0
+validation-15-04,Poisson bound,False,,
+validation-15-05,Poisson bound,False,,
+validation-15-06,Poisson bound,True,2031-09-10 00:00:00,2.0
+validation-15-07,Poisson bound,True,2031-09-11 03:00:00,1.0
+validation-15-08,Poisson bound,False,,
+validation-15-09,Poisson bound,False,,
+validation-15-10,Poisson bound,False,,
+validation-15-11,Poisson bound,True,2031-09-23 17:00:00,1.0
+validation-15-12,Poisson bound,True,2031-09-29 18:00:00,3.0
+validation-15-01,Poisson tail,True,2031-09-02 17:00:00,1.0
+validation-15-02,Poisson tail,True,2031-09-03 11:00:00,1.0
+validation-15-03,Poisson tail,True,2031-09-04 13:00:00,1.0
+validation-15-04,Poisson tail,False,,
+validation-15-05,Poisson tail,False,,
+validation-15-06,Poisson tail,True,2031-09-10 00:00:00,2.0
+validation-15-07,Poisson tail,True,2031-09-11 03:00:00,1.0
+validation-15-08,Poisson tail,False,,
+validation-15-09,Poisson tail,False,,
+validation-15-10,Poisson tail,False,,
+validation-15-11,Poisson tail,True,2031-09-23 17:00:00,1.0
+validation-15-12,Poisson tail,True,2031-09-29 18:00:00,3.0
+validation-16-01,CUSUM,False,,
+validation-16-02,CUSUM,True,2031-09-07 06:00:00,1.0
+validation-16-03,CUSUM,False,,
+validation-16-04,CUSUM,True,2031-09-11 23:00:00,5.0
+validation-16-05,CUSUM,True,2031-09-13 16:00:00,5.0
+validation-16-06,CUSUM,True,2031-09-16 02:00:00,2.0
+validation-16-07,CUSUM,True,2031-09-20 20:00:00,6.0
+validation-16-08,CUSUM,False,,
+validation-16-09,CUSUM,True,2031-09-24 21:00:00,3.0
+validation-16-10,CUSUM,True,2031-09-26 19:00:00,1.0
+validation-16-11,CUSUM,False,,
+validation-16-12,CUSUM,True,2031-09-29 22:00:00,1.0
+validation-16-01,Residual,False,,
+validation-16-02,Residual,True,2031-09-07 06:00:00,1.0
+validation-16-03,Residual,False,,
+validation-16-04,Residual,True,2031-09-12 00:00:00,6.0
+validation-16-05,Residual,True,2031-09-13 12:00:00,1.0
+validation-16-06,Residual,True,2031-09-16 02:00:00,2.0
+validation-16-07,Residual,True,2031-09-20 20:00:00,6.0
+validation-16-08,Residual,False,,
+validation-16-09,Residual,False,,
+validation-16-10,Residual,True,2031-09-26 19:00:00,1.0
+validation-16-11,Residual,False,,
+validation-16-12,Residual,True,2031-09-29 22:00:00,1.0
+validation-16-01,Poisson bound,False,,
+validation-16-02,Poisson bound,True,2031-09-07 06:00:00,1.0
+validation-16-03,Poisson bound,False,,
+validation-16-04,Poisson bound,True,2031-09-12 01:00:00,7.0
+validation-16-05,Poisson bound,True,2031-09-13 12:00:00,1.0
+validation-16-06,Poisson bound,False,,
+validation-16-07,Poisson bound,True,2031-09-20 20:00:00,6.0
+validation-16-08,Poisson bound,False,,
+validation-16-09,Poisson bound,False,,
+validation-16-10,Poisson bound,True,2031-09-26 19:00:00,1.0
+validation-16-11,Poisson bound,False,,
+validation-16-12,Poisson bound,True,2031-09-29 22:00:00,1.0
+validation-16-01,Poisson tail,False,,
+validation-16-02,Poisson tail,True,2031-09-07 06:00:00,1.0
+validation-16-03,Poisson tail,False,,
+validation-16-04,Poisson tail,True,2031-09-12 01:00:00,7.0
+validation-16-05,Poisson tail,True,2031-09-13 12:00:00,1.0
+validation-16-06,Poisson tail,False,,
+validation-16-07,Poisson tail,True,2031-09-20 20:00:00,6.0
+validation-16-08,Poisson tail,False,,
+validation-16-09,Poisson tail,False,,
+validation-16-10,Poisson tail,True,2031-09-26 19:00:00,1.0
+validation-16-11,Poisson tail,False,,
+validation-16-12,Poisson tail,True,2031-09-29 22:00:00,1.0
+validation-17-01,CUSUM,True,2031-09-03 00:00:00,1.0
+validation-17-02,CUSUM,True,2031-09-04 07:00:00,4.0
+validation-17-03,CUSUM,False,,
+validation-17-04,CUSUM,True,2031-09-06 15:00:00,2.0
+validation-17-05,CUSUM,True,2031-09-07 23:00:00,2.0
+validation-17-06,CUSUM,True,2031-09-09 06:00:00,3.0
+validation-17-07,CUSUM,True,2031-09-19 16:00:00,2.0
+validation-17-08,CUSUM,True,2031-09-20 20:00:00,4.0
+validation-17-09,CUSUM,True,2031-09-22 07:00:00,3.0
+validation-17-10,CUSUM,True,2031-09-23 10:00:00,1.0
+validation-17-11,CUSUM,False,,
+validation-17-12,CUSUM,True,2031-09-26 20:00:00,1.0
+validation-17-01,Residual,True,2031-09-03 00:00:00,1.0
+validation-17-02,Residual,True,2031-09-04 08:00:00,5.0
+validation-17-03,Residual,False,,
+validation-17-04,Residual,True,2031-09-06 15:00:00,2.0
+validation-17-05,Residual,True,2031-09-07 22:00:00,1.0
+validation-17-06,Residual,True,2031-09-09 09:00:00,6.0
+validation-17-07,Residual,True,2031-09-19 18:00:00,4.0
+validation-17-08,Residual,True,2031-09-20 20:00:00,4.0
+validation-17-09,Residual,True,2031-09-22 07:00:00,3.0
+validation-17-10,Residual,True,2031-09-23 10:00:00,1.0
+validation-17-11,Residual,False,,
+validation-17-12,Residual,True,2031-09-26 20:00:00,1.0
+validation-17-01,Poisson bound,True,2031-09-03 00:00:00,1.0
+validation-17-02,Poisson bound,True,2031-09-04 08:00:00,5.0
+validation-17-03,Poisson bound,False,,
+validation-17-04,Poisson bound,True,2031-09-06 15:00:00,2.0
+validation-17-05,Poisson bound,True,2031-09-07 22:00:00,1.0
+validation-17-06,Poisson bound,True,2031-09-09 09:00:00,6.0
+validation-17-07,Poisson bound,True,2031-09-19 18:00:00,4.0
+validation-17-08,Poisson bound,True,2031-09-20 20:00:00,4.0
+validation-17-09,Poisson bound,True,2031-09-22 07:00:00,3.0
+validation-17-10,Poisson bound,True,2031-09-23 10:00:00,1.0
+validation-17-11,Poisson bound,False,,
+validation-17-12,Poisson bound,True,2031-09-26 20:00:00,1.0
+validation-17-01,Poisson tail,True,2031-09-03 00:00:00,1.0
+validation-17-02,Poisson tail,True,2031-09-04 08:00:00,5.0
+validation-17-03,Poisson tail,False,,
+validation-17-04,Poisson tail,True,2031-09-06 15:00:00,2.0
+validation-17-05,Poisson tail,True,2031-09-07 22:00:00,1.0
+validation-17-06,Poisson tail,True,2031-09-09 09:00:00,6.0
+validation-17-07,Poisson tail,True,2031-09-19 18:00:00,4.0
+validation-17-08,Poisson tail,True,2031-09-20 20:00:00,4.0
+validation-17-09,Poisson tail,True,2031-09-22 07:00:00,3.0
+validation-17-10,Poisson tail,True,2031-09-23 10:00:00,1.0
+validation-17-11,Poisson tail,False,,
+validation-17-12,Poisson tail,True,2031-09-26 20:00:00,1.0
+validation-18-01,CUSUM,True,2031-09-04 05:00:00,1.0
+validation-18-02,CUSUM,True,2031-09-05 06:00:00,3.0
+validation-18-03,CUSUM,True,2031-09-10 07:00:00,3.0
+validation-18-04,CUSUM,True,2031-09-11 13:00:00,1.0
+validation-18-05,CUSUM,True,2031-09-14 23:00:00,1.0
+validation-18-06,CUSUM,True,2031-09-16 21:00:00,3.0
+validation-18-07,CUSUM,True,2031-09-21 09:00:00,5.0
+validation-18-08,CUSUM,True,2031-09-22 03:00:00,2.0
+validation-18-09,CUSUM,True,2031-09-23 22:00:00,1.0
+validation-18-10,CUSUM,False,,
+validation-18-11,CUSUM,False,,
+validation-18-12,CUSUM,False,,
+validation-18-01,Residual,True,2031-09-04 05:00:00,1.0
+validation-18-02,Residual,True,2031-09-05 06:00:00,3.0
+validation-18-03,Residual,True,2031-09-10 07:00:00,3.0
+validation-18-04,Residual,True,2031-09-11 13:00:00,1.0
+validation-18-05,Residual,True,2031-09-14 23:00:00,1.0
+validation-18-06,Residual,True,2031-09-16 22:00:00,4.0
+validation-18-07,Residual,True,2031-09-21 09:00:00,5.0
+validation-18-08,Residual,True,2031-09-22 02:00:00,1.0
+validation-18-09,Residual,True,2031-09-23 22:00:00,1.0
+validation-18-10,Residual,False,,
+validation-18-11,Residual,False,,
+validation-18-12,Residual,False,,
+validation-18-01,Poisson bound,True,2031-09-04 05:00:00,1.0
+validation-18-02,Poisson bound,True,2031-09-05 06:00:00,3.0
+validation-18-03,Poisson bound,True,2031-09-10 07:00:00,3.0
+validation-18-04,Poisson bound,True,2031-09-11 13:00:00,1.0
+validation-18-05,Poisson bound,True,2031-09-14 23:00:00,1.0
+validation-18-06,Poisson bound,True,2031-09-16 22:00:00,4.0
+validation-18-07,Poisson bound,True,2031-09-21 09:00:00,5.0
+validation-18-08,Poisson bound,True,2031-09-22 04:00:00,3.0
+validation-18-09,Poisson bound,True,2031-09-23 22:00:00,1.0
+validation-18-10,Poisson bound,False,,
+validation-18-11,Poisson bound,False,,
+validation-18-12,Poisson bound,False,,
+validation-18-01,Poisson tail,True,2031-09-04 05:00:00,1.0
+validation-18-02,Poisson tail,True,2031-09-05 06:00:00,3.0
+validation-18-03,Poisson tail,True,2031-09-10 07:00:00,3.0
+validation-18-04,Poisson tail,True,2031-09-11 13:00:00,1.0
+validation-18-05,Poisson tail,True,2031-09-14 23:00:00,1.0
+validation-18-06,Poisson tail,True,2031-09-16 22:00:00,4.0
+validation-18-07,Poisson tail,True,2031-09-21 09:00:00,5.0
+validation-18-08,Poisson tail,True,2031-09-22 04:00:00,3.0
+validation-18-09,Poisson tail,True,2031-09-23 22:00:00,1.0
+validation-18-10,Poisson tail,False,,
+validation-18-11,Poisson tail,False,,
+validation-18-12,Poisson tail,False,,
+validation-19-01,CUSUM,True,2031-09-03 15:00:00,4.0
+validation-19-02,CUSUM,False,,
+validation-19-03,CUSUM,True,2031-09-07 01:00:00,2.0
+validation-19-04,CUSUM,True,2031-09-13 11:00:00,1.0
+validation-19-05,CUSUM,True,2031-09-14 23:00:00,2.0
+validation-19-06,CUSUM,True,2031-09-16 01:00:00,5.0
+validation-19-07,CUSUM,True,2031-09-17 21:00:00,2.0
+validation-19-08,CUSUM,True,2031-09-19 00:00:00,4.0
+validation-19-09,CUSUM,False,,
+validation-19-10,CUSUM,True,2031-09-24 08:00:00,2.0
+validation-19-11,CUSUM,False,,
+validation-19-12,CUSUM,False,,
+validation-19-01,Residual,False,,
+validation-19-02,Residual,False,,
+validation-19-03,Residual,True,2031-09-07 00:00:00,1.0
+validation-19-04,Residual,True,2031-09-13 11:00:00,1.0
+validation-19-05,Residual,True,2031-09-15 01:00:00,4.0
+validation-19-06,Residual,True,2031-09-16 00:00:00,4.0
+validation-19-07,Residual,True,2031-09-17 21:00:00,2.0
+validation-19-08,Residual,True,2031-09-19 00:00:00,4.0
+validation-19-09,Residual,False,,
+validation-19-10,Residual,True,2031-09-24 08:00:00,2.0
+validation-19-11,Residual,True,2031-09-27 05:00:00,1.0
+validation-19-12,Residual,False,,
+validation-19-01,Poisson bound,False,,
+validation-19-02,Poisson bound,False,,
+validation-19-03,Poisson bound,True,2031-09-07 01:00:00,2.0
+validation-19-04,Poisson bound,True,2031-09-13 11:00:00,1.0
+validation-19-05,Poisson bound,True,2031-09-15 02:00:00,5.0
+validation-19-06,Poisson bound,True,2031-09-16 02:00:00,6.0
+validation-19-07,Poisson bound,True,2031-09-17 21:00:00,2.0
+validation-19-08,Poisson bound,True,2031-09-19 00:00:00,4.0
+validation-19-09,Poisson bound,False,,
+validation-19-10,Poisson bound,True,2031-09-24 08:00:00,2.0
+validation-19-11,Poisson bound,False,,
+validation-19-12,Poisson bound,False,,
+validation-19-01,Poisson tail,False,,
+validation-19-02,Poisson tail,False,,
+validation-19-03,Poisson tail,True,2031-09-07 01:00:00,2.0
+validation-19-04,Poisson tail,True,2031-09-13 11:00:00,1.0
+validation-19-05,Poisson tail,True,2031-09-15 02:00:00,5.0
+validation-19-06,Poisson tail,True,2031-09-16 02:00:00,6.0
+validation-19-07,Poisson tail,True,2031-09-17 21:00:00,2.0
+validation-19-08,Poisson tail,True,2031-09-19 00:00:00,4.0
+validation-19-09,Poisson tail,False,,
+validation-19-10,Poisson tail,True,2031-09-24 08:00:00,2.0
+validation-19-11,Poisson tail,False,,
+validation-19-12,Poisson tail,False,,
+validation-20-01,CUSUM,False,,
+validation-20-02,CUSUM,False,,
+validation-20-03,CUSUM,True,2031-09-06 12:00:00,2.0
+validation-20-04,CUSUM,True,2031-09-07 21:00:00,1.0
+validation-20-05,CUSUM,False,,
+validation-20-06,CUSUM,True,2031-09-13 00:00:00,5.0
+validation-20-07,CUSUM,False,,
+validation-20-08,CUSUM,True,2031-09-23 22:00:00,1.0
+validation-20-09,CUSUM,True,2031-09-26 07:00:00,3.0
+validation-20-10,CUSUM,True,2031-09-27 15:00:00,2.0
+validation-20-11,CUSUM,True,2031-09-29 00:00:00,2.0
+validation-20-12,CUSUM,True,2031-09-29 19:00:00,5.0
+validation-20-01,Residual,False,,
+validation-20-02,Residual,False,,
+validation-20-03,Residual,True,2031-09-06 12:00:00,2.0
+validation-20-04,Residual,True,2031-09-07 21:00:00,1.0
+validation-20-05,Residual,True,2031-09-08 17:00:00,1.0
+validation-20-06,Residual,True,2031-09-13 00:00:00,5.0
+validation-20-07,Residual,False,,
+validation-20-08,Residual,True,2031-09-23 22:00:00,1.0
+validation-20-09,Residual,True,2031-09-26 05:00:00,1.0
+validation-20-10,Residual,True,2031-09-27 15:00:00,2.0
+validation-20-11,Residual,True,2031-09-28 23:00:00,1.0
+validation-20-12,Residual,True,2031-09-29 18:00:00,4.0
+validation-20-01,Poisson bound,False,,
+validation-20-02,Poisson bound,False,,
+validation-20-03,Poisson bound,True,2031-09-06 12:00:00,2.0
+validation-20-04,Poisson bound,True,2031-09-07 21:00:00,1.0
+validation-20-05,Poisson bound,True,2031-09-08 17:00:00,1.0
+validation-20-06,Poisson bound,True,2031-09-13 00:00:00,5.0
+validation-20-07,Poisson bound,False,,
+validation-20-08,Poisson bound,True,2031-09-23 22:00:00,1.0
+validation-20-09,Poisson bound,True,2031-09-26 09:00:00,5.0
+validation-20-10,Poisson bound,True,2031-09-27 15:00:00,2.0
+validation-20-11,Poisson bound,True,2031-09-28 23:00:00,1.0
+validation-20-12,Poisson bound,True,2031-09-29 18:00:00,4.0
+validation-20-01,Poisson tail,False,,
+validation-20-02,Poisson tail,False,,
+validation-20-03,Poisson tail,True,2031-09-06 12:00:00,2.0
+validation-20-04,Poisson tail,True,2031-09-07 21:00:00,1.0
+validation-20-05,Poisson tail,True,2031-09-08 17:00:00,1.0
+validation-20-06,Poisson tail,True,2031-09-13 00:00:00,5.0
+validation-20-07,Poisson tail,False,,
+validation-20-08,Poisson tail,True,2031-09-23 22:00:00,1.0
+validation-20-09,Poisson tail,True,2031-09-26 09:00:00,5.0
+validation-20-10,Poisson tail,True,2031-09-27 15:00:00,2.0
+validation-20-11,Poisson tail,True,2031-09-28 23:00:00,1.0
+validation-20-12,Poisson tail,True,2031-09-29 18:00:00,4.0
