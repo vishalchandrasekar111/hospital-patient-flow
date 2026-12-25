@@ -3,7 +3,7 @@
 Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
 
 ## Status
-Phase 9 is complete. The project includes data inspection, exploratory analysis, four daily baselines, verified Poisson prediction intervals, six hourly baselines and 20 candidate hourly features.
+Phase 10 is complete. The project includes daily baselines and Poisson prediction intervals, six hourly baselines, 20 candidate hourly features and 12 initial hourly machine learning experiments.
 
 Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses information available through the previous day. The seven-day moving average achieved the lowest validation mean absolute error (4.586 arrivals per day). The training mean of 42.01 arrivals per day serves as the simple reference and Poisson baseline.
 
@@ -16,6 +16,10 @@ Hourly forecasts use a rolling one-hour-ahead horizon. The training hour-of-day 
 The hourly feature dataset preserves all 7,344 hours. The first 168 training hours lack a full week of history, leaving 4,248 complete training rows, 720 validation rows and 2,208 test rows. The feature summary uses training data for distributions and correlations.
 
 [Hourly feature guide](docs/hourly_features.md) · [Feature summary](reports/hourly_feature_summary.csv)
+
+Linear regression with all 20 features led the initial comparison with validation MAE of 0.993091, a 0.286% improvement over the original hour-of-day baseline. The baseline had lower RMSE. The comparison covers one synthetic validation month and model selection remains open.
+
+[Experiment guide](docs/hourly_ml.md) · [Results](reports/hourly_ml_results.csv) · [Validation predictions](reports/hourly_validation_predictions.csv) · [Comparison](reports/figures/hourly_ml_comparison.png) · [Feature ablation](reports/figures/hourly_feature_ablation.png) · [Forecasts](reports/figures/hourly_validation_forecasts.png)
 
 ## Data
 - Source: UCL PatientFlow synthetic dataset (https://github.com/UCL-CORU/patientflow)
@@ -50,9 +54,12 @@ Run these commands from the project root with the virtual environment active.
     python scripts/uncertainty_daily.py
     python scripts/baseline_hourly.py
     python scripts/feature_engineering_hourly.py
+    python scripts/train_hourly_models.py
 
 The uncertainty script prints coverage and writes a CSV and a PNG under `reports/`. It estimates the Poisson rate on training days and evaluates the same intervals on validation and test days.
 
 The hourly script checks the complete 7,344-hour timeline and 12,636 arrivals, then writes validation scores and two charts. It uses the existing dependencies.
 
 The feature script reuses the hourly loader, checks for leakage and writes `data/processed/hourly_features.csv` locally. Git ignores the entire `data/` directory. The shareable summary in `reports/hourly_feature_summary.csv` includes definitions, data types, availability and missing counts.
+
+Run the training script after feature engineering. It reads the first 5,136 hours of the processed file, fits the 12 candidates and two references and writes two CSVs and three figures. The pinned environment was verified with Python 3.10.11.
