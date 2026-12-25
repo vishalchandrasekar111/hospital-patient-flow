@@ -58,3 +58,38 @@ Each interval gives a range for the next day's count. The bounds come from the l
 Wider intervals covered more days in both periods. The 95% interval covered 92.39% of test days. Six days fell below 30 arrivals and one exceeded 55. With 92 test days, each day changes coverage by about 1.09 percentage points. The bounds were set using training data alone.
 
 [Baseline metrics](../reports/baseline_daily_results.csv) · [Interval metrics](../reports/uncertainty_daily_results.csv) · [Prediction interval chart](../reports/figures/daily_prediction_intervals.png)
+
+## Rolling one-hour-ahead forecasting
+
+At the start of each hour, predict arrivals during that hour using counts through the last completed hour. For example, at 13:00 the forecast covers 13:00 through 13:59. The count for that hour becomes available for the 14:00 forecast. This assumes completed counts are available immediately.
+
+The script groups arrivals by the start of each hour and applies each day's dataset label to all 24 hours. The complete timeline contains 7,344 hours and 12,636 arrivals. The 1,965 hours with zero arrivals carry information about quiet periods. Dropping them would inflate the average and turn a 24-row lag into an unpredictable span of time.
+
+| Split | First hour | Last hour | Hours |
+| --- | --- | --- | ---: |
+| Training | 2031-03-01 00:00 | 2031-08-31 23:00 | 4,416 |
+| Validation | 2031-09-01 00:00 | 2031-09-30 23:00 | 720 |
+| Test | 2031-10-01 00:00 | 2031-12-31 23:00 | 2,208 |
+
+### Training pattern
+
+The training mean was 1.750 arrivals per hour. The hour starting at 05:00 averaged 0.457 arrivals, while 13:00 averaged 3.158. Daily totals hide this variation. Hourly forecasts can use the known time of day to distinguish busy and quiet periods. Daily and hourly MAE measure errors over different lengths of time, so their magnitudes alone cannot establish which horizon is more predictable.
+
+### Validation comparison
+
+Every model forecast the same 720 hours, including the first hour of September. The lagged models used August history at the boundary and then incorporated completed September hours. A lag of 24 means looking back exactly 24 hours. The moving average shifts the counts back one hour before averaging to exclude the target. Test hours were used only for aggregation and split checks.
+
+| Baseline | Forecast rule | MAE | RMSE | WAPE |
+| --- | --- | ---: | ---: | ---: |
+| Hour-of-day mean | Average the matching clock hour across training days | **0.996** | **1.313** | **57.74%** |
+| Global training mean | Average all training hours | 1.283 | 1.604 | 74.40% |
+| 24-hour moving average | Average the previous 24 completed hours | 1.291 | 1.634 | 74.84% |
+| Same hour last week | Use the count 168 hours earlier | 1.301 | 1.788 | 75.44% |
+| Same hour yesterday | Use the count 24 hours earlier | 1.379 | 1.915 | 79.95% |
+| Previous hour | Use the last completed hour's count | 1.411 | 1.905 | 81.80% |
+
+MAE measures the average absolute error in arrivals per hour. Root mean squared error (RMSE) gives greater weight to large errors by squaring them before averaging. Weighted absolute percentage error (WAPE) divides the sum of absolute errors by the 1,242 actual validation arrivals. This keeps zero-count hours in the evaluation without dividing by individual hourly counts.
+
+The hour-of-day mean reduced validation MAE by 22.4% relative to the global mean. Its average error was about one arrival per hour. Averaging across training days smooths out fluctuations in individual hours. Future hourly models should compete against this baseline using the same rolling horizon and validation hours. The ranking reflects one synthetic month.
+
+[Hourly metrics](../reports/baseline_hourly_results.csv) · [Training pattern](../reports/figures/hourly_training_pattern.png) · [Validation MAE](../reports/figures/hourly_validation_mae.png)

@@ -3,11 +3,15 @@
 Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
 
 ## Status
-Phase 7 is complete. The project includes data inspection, exploratory analysis, four daily baselines and verified Poisson prediction intervals. Hourly baselines are the next phase.
+Phase 8 is complete. The project includes data inspection, exploratory analysis, four daily baselines, verified Poisson prediction intervals and six hourly baselines.
 
 Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses information available through the previous day. The seven-day moving average achieved the lowest validation mean absolute error (4.586 arrivals per day). The training mean of 42.01 arrivals per day serves as the simple reference and Poisson baseline.
 
 [Findings and interpretation](docs/eda_findings.md) · [Daily baseline results](reports/baseline_daily_results.csv) · [Prediction interval results](reports/uncertainty_daily_results.csv) · [Chart](reports/figures/daily_prediction_intervals.png)
+
+Hourly forecasts use a rolling one-hour-ahead horizon. The training hour-of-day mean had the lowest validation MAE (0.996 arrivals per hour) over all 720 September hours. It is the benchmark for future hourly models. The hourly test period is reserved for final evaluation.
+
+[Hourly baseline results](reports/baseline_hourly_results.csv) · [Training pattern](reports/figures/hourly_training_pattern.png) · [Validation MAE](reports/figures/hourly_validation_mae.png)
 
 ## Data
 - Source: UCL PatientFlow synthetic dataset (https://github.com/UCL-CORU/patientflow)
@@ -34,11 +38,14 @@ Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses inform
     .venv\Scripts\activate
     pip install -r requirements.txt
 
-## Reproduce the daily reports
+## Reproduce the forecasting reports
 
 Run these commands from the project root with the virtual environment active.
 
     python scripts/baseline_daily.py
     python scripts/uncertainty_daily.py
+    python scripts/baseline_hourly.py
 
 The uncertainty script prints coverage and writes a CSV and a PNG under `reports/`. It estimates the Poisson rate on training days and evaluates the same intervals on validation and test days.
+
+The hourly script checks the complete 7,344-hour timeline and 12,636 arrivals, then writes validation scores and two charts. It uses the existing dependencies.

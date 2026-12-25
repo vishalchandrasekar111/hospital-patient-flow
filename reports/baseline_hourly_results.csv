@@ -1,0 +1,7 @@
+model,split,hours,MAE,RMSE,WAPE
+hour_of_day_mean,valid,720,0.995939,1.313174,0.577356
+train_mean,valid,720,1.283348,1.603818,0.74397
+moving_avg_24,valid,720,1.29103,1.633666,0.748423
+same_hour_last_week,valid,720,1.301389,1.787689,0.754428
+same_hour_yesterday,valid,720,1.379167,1.914492,0.799517
+previous_hour,valid,720,1.411111,1.904673,0.818035
