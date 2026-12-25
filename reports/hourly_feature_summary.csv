@@ -1,0 +1,21 @@
+feature,definition,dtype,available_at_forecast,missing_total,missing_train,missing_valid,missing_test,train_mean,train_std,train_min,train_25%,train_50%,train_75%,train_max,train_target_correlation
+hour_of_day,Forecast hour (0–23),int32,Known from calendar,0,0,0,0,11.5,6.92297,0.0,5.75,11.5,17.25,23.0,0.274793
+day_of_week,"Forecast weekday (Monday=0, Sunday=6)",int32,Known from calendar,0,0,0,0,3.027174,2.006825,0.0,1.0,3.0,5.0,6.0,-0.010036
+is_weekend,"1 for Saturday or Sunday, 0 otherwise",int64,Known from calendar,0,0,0,0,0.293478,0.455407,0.0,0.0,0.0,1.0,1.0,0.000517
+hour_of_day_sin,sin(2π × hour_of_day / 24),float64,Known from calendar,0,0,0,0,-0.0,0.707187,-1.0,-0.707107,0.0,0.707107,1.0,-0.318697
+hour_of_day_cos,cos(2π × hour_of_day / 24),float64,Known from calendar,0,0,0,0,-0.0,0.707187,-1.0,-0.707107,-0.0,0.707107,1.0,-0.464166
+day_of_week_sin,sin(2π × day_of_week / 7),float64,Known from calendar,0,0,0,0,-0.009548,0.709278,-0.974928,-0.781831,0.0,0.781831,0.974928,-0.000377
+day_of_week_cos,cos(2π × day_of_week / 7),float64,Known from calendar,0,0,0,0,0.002179,0.705021,-0.900969,-0.900969,-0.222521,0.62349,1.0,0.002351
+lag_1,Arrivals 1 hours before the forecast hour,float64,After required hours have completed,1,1,0,0,1.750396,1.642419,0.0,0.0,1.0,3.0,11.0,0.306426
+lag_2,Arrivals 2 hours before the forecast hour,float64,After required hours have completed,2,2,0,0,1.750793,1.642393,0.0,0.0,1.0,3.0,11.0,0.275843
+lag_3,Arrivals 3 hours before the forecast hour,float64,After required hours have completed,3,3,0,0,1.750963,1.642541,0.0,0.0,1.0,3.0,11.0,0.215454
+lag_24,Arrivals 24 hours before the forecast hour,float64,After required hours have completed,24,24,0,0,1.75,1.642738,0.0,0.0,1.0,3.0,11.0,0.324503
+lag_48,Arrivals 48 hours before the forecast hour,float64,After required hours have completed,48,48,0,0,1.748626,1.641989,0.0,0.0,1.0,3.0,11.0,0.341417
+lag_168,Arrivals 168 hours before the forecast hour,float64,After required hours have completed,168,168,0,0,1.750706,1.644321,0.0,0.0,1.0,3.0,11.0,0.325359
+rolling_mean_3,Mean arrivals over the previous 3 completed hours,float64,After required hours have completed,3,3,0,0,1.75051,1.196672,0.0,0.666667,1.666667,2.666667,7.0,0.36513
+rolling_mean_6,Mean arrivals over the previous 6 completed hours,float64,After required hours have completed,6,6,0,0,1.750869,0.996802,0.0,0.833333,1.666667,2.5,5.666667,0.274348
+rolling_mean_12,Mean arrivals over the previous 12 completed hours,float64,After required hours have completed,12,12,0,0,1.750984,0.701503,0.25,1.166667,1.666667,2.25,4.0,-0.067099
+rolling_mean_24,Mean arrivals over the previous 24 completed hours,float64,After required hours have completed,24,24,0,0,1.749943,0.268029,1.041667,1.583333,1.75,1.916667,2.583333,-0.002747
+rolling_mean_168,Mean arrivals over the previous 168 completed hours,float64,After required hours have completed,168,168,0,0,1.753537,0.106793,1.464286,1.678571,1.75,1.833333,2.029762,0.00184
+rolling_std_24,Sample standard deviation over the previous 24 completed hours,float64,After required hours have completed,24,24,0,0,1.630424,0.288694,0.963087,1.414214,1.601064,1.793709,2.764946,-0.002659
+rolling_std_168,Sample standard deviation over the previous 168 completed hours,float64,After required hours have completed,168,168,0,0,1.645121,0.116906,1.385685,1.568101,1.643908,1.699383,2.116375,-0.008004

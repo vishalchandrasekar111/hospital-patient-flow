@@ -3,7 +3,7 @@
 Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
 
 ## Status
-Phase 8 is complete. The project includes data inspection, exploratory analysis, four daily baselines, verified Poisson prediction intervals and six hourly baselines.
+Phase 9 is complete. The project includes data inspection, exploratory analysis, four daily baselines, verified Poisson prediction intervals, six hourly baselines and 20 candidate hourly features.
 
 Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses information available through the previous day. The seven-day moving average achieved the lowest validation mean absolute error (4.586 arrivals per day). The training mean of 42.01 arrivals per day serves as the simple reference and Poisson baseline.
 
@@ -12,6 +12,10 @@ Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses inform
 Hourly forecasts use a rolling one-hour-ahead horizon. The training hour-of-day mean had the lowest validation MAE (0.996 arrivals per hour) over all 720 September hours. It is the benchmark for future hourly models. The hourly test period is reserved for final evaluation.
 
 [Hourly baseline results](reports/baseline_hourly_results.csv) · [Training pattern](reports/figures/hourly_training_pattern.png) · [Validation MAE](reports/figures/hourly_validation_mae.png)
+
+The hourly feature dataset preserves all 7,344 hours. The first 168 training hours lack a full week of history, leaving 4,248 complete training rows, 720 validation rows and 2,208 test rows. The feature summary uses training data for distributions and correlations.
+
+[Hourly feature guide](docs/hourly_features.md) · [Feature summary](reports/hourly_feature_summary.csv)
 
 ## Data
 - Source: UCL PatientFlow synthetic dataset (https://github.com/UCL-CORU/patientflow)
@@ -38,14 +42,17 @@ Hourly forecasts use a rolling one-hour-ahead horizon. The training hour-of-day 
     .venv\Scripts\activate
     pip install -r requirements.txt
 
-## Reproduce the forecasting reports
+## Reproduce the reports and hourly features
 
 Run these commands from the project root with the virtual environment active.
 
     python scripts/baseline_daily.py
     python scripts/uncertainty_daily.py
     python scripts/baseline_hourly.py
+    python scripts/feature_engineering_hourly.py
 
 The uncertainty script prints coverage and writes a CSV and a PNG under `reports/`. It estimates the Poisson rate on training days and evaluates the same intervals on validation and test days.
 
 The hourly script checks the complete 7,344-hour timeline and 12,636 arrivals, then writes validation scores and two charts. It uses the existing dependencies.
+
+The feature script reuses the hourly loader, checks for leakage and writes `data/processed/hourly_features.csv` locally. Git ignores the entire `data/` directory. The shareable summary in `reports/hourly_feature_summary.csv` includes definitions, data types, availability and missing counts.
