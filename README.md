@@ -3,7 +3,7 @@
 Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
 
 ## Status
-Phase 10B is complete. The project includes daily baselines and Poisson prediction intervals, six hourly baselines, 20 candidate hourly features, 12 initial ML experiments and expanding-window hourly model selection.
+Phase 11 is complete. The project includes daily and hourly forecasting, daily Poisson prediction intervals, hourly ML comparisons and specialty-level forecasts at both horizons.
 
 Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses information available through the previous day. The seven-day moving average achieved the lowest validation mean absolute error (4.586 arrivals per day). The training mean of 42.01 arrivals per day serves as the simple reference and Poisson baseline.
 
@@ -21,9 +21,13 @@ Linear regression with all 20 features led the initial comparison with validatio
 
 [Experiment guide](docs/hourly_ml.md) · [Results](reports/hourly_ml_results.csv) · [Validation predictions](reports/hourly_validation_predictions.csv) · [Comparison](reports/figures/hourly_ml_comparison.png) · [Feature ablation](reports/figures/hourly_feature_ablation.png) · [Forecasts](reports/figures/hourly_validation_forecasts.png)
 
-**Recommended hourly model — hour-of-day mean.** LightGBM led three internal folds by 0.083% in mean MAE. On September's previously examined validation data, the matched hour-of-day mean had lower MAE (0.997960 versus 0.999818) and lower RMSE. The hourly test period remains reserved for final evaluation.
+**Selected hourly model — hour-of-day mean.** LightGBM led three internal folds by 0.083% in mean MAE. On September's previously examined validation data, the matched hour-of-day mean had lower MAE (0.997960 versus 0.999818) and lower RMSE. The fixed LightGBM challenger is retained for final evaluation.
 
 [Selection rationale](docs/hourly_ml.md#phase-10b-expanding-window-selection) · [Configurations](reports/hourly_cv_configs.csv) · [Fold results](reports/hourly_cv_folds.csv) · [Ranking](reports/hourly_cv_summary.csv) · [September comparison](reports/hourly_selected_validation.csv) · [Stability chart](reports/figures/hourly_cv_stability.png)
+
+**Specialty forecasts.** The daily training mean per specialty and the hourly allocation of the hour-of-day total by training shares led pooled September MAE at 2.242826 and 0.370433 arrivals per specialty per period, respectively. Both retain the `unknown` category. The hourly and specialty test periods remain reserved for final evaluation.
+
+[Specialty methods and findings](docs/specialty_forecasting.md) · [Metrics](reports/specialty_metrics.csv) · [September predictions](reports/specialty_validation_predictions.csv) · [Reconciliation](reports/specialty_reconciliation.csv)
 
 ## Data
 - Source: UCL PatientFlow synthetic dataset (https://github.com/UCL-CORU/patientflow)
@@ -60,6 +64,7 @@ Run these commands from the project root with the virtual environment active.
     python scripts/feature_engineering_hourly.py
     python scripts/train_hourly_models.py
     python scripts/tune_hourly_models.py
+    python scripts/forecast_specialty.py
 
 The uncertainty script prints coverage and writes a CSV and a PNG under `reports/`. It estimates the Poisson rate on training days and evaluates the same intervals on validation and test days.
 
@@ -70,3 +75,5 @@ The feature script reuses the hourly loader, checks for leakage and writes `data
 Run the training script after feature engineering. It reads the first 5,136 hours of the processed file, fits the 12 candidates and two references and writes two CSVs and three figures. The pinned environment was verified with Python 3.10.11.
 
 The tuning script uses only March–August for ranking. It then reads September to compare the selected ML candidate against the matched baseline. It writes four CSVs and two charts separately from the initial experiments.
+
+The specialty script reads the raw inpatient arrivals and reuses the hourly timeline. It checks the daily and hourly totals and writes four CSVs and three charts. The forecasts use training data and completed observations available at each forecast time.
