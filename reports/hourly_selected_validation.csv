@@ -1,0 +1,3 @@
+candidate,train_hours,valid_hours,mae,rmse,wape,mae_difference_vs_baseline,bootstrap_lower_95,bootstrap_upper_95,hours_better,hours_worse,hours_tied,days_better
+Hour of day,4248,720,0.9979598242310107,1.313719792559223,0.5785274343368177,,,,,,,
+LightGBM A d4 leaves10,4248,720,0.9998179897218387,1.3154659750304747,0.579604631722805,0.0018581654908278505,-0.0046545253395563315,0.008449237467550394,356.0,364.0,0.0,13.0
