@@ -3,7 +3,7 @@
 Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
 
 ## Status
-Phase 11 is complete. The project includes daily and hourly forecasting, daily Poisson prediction intervals, hourly ML comparisons and specialty-level forecasts at both horizons.
+Phase 12 is complete. The project includes daily and hourly forecasts for totals and specialties, hourly ML comparisons and prediction intervals at 80%, 90% and 95%.
 
 Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses information available through the previous day. The seven-day moving average achieved the lowest validation mean absolute error (4.586 arrivals per day). The training mean of 42.01 arrivals per day serves as the simple reference and Poisson baseline.
 
@@ -28,6 +28,10 @@ Linear regression with all 20 features led the initial comparison with validatio
 **Specialty forecasts.** The daily training mean per specialty and the hourly allocation of the hour-of-day total by training shares led pooled September MAE at 2.242826 and 0.370433 arrivals per specialty per period, respectively. Both retain the `unknown` category. The hourly and specialty test periods remain reserved for final evaluation.
 
 [Specialty methods and findings](docs/specialty_forecasting.md) · [Metrics](reports/specialty_metrics.csv) · [September predictions](reports/specialty_validation_predictions.csv) · [Reconciliation](reports/specialty_reconciliation.csv)
+
+**Uncertainty.** Adaptive Poisson intervals achieved the lowest September mean interval scores for hourly totals and pooled specialties at all three levels. The fixed daily Poisson reference remains competitive. High coverage in sparse groups often reflects frequent zero counts. September was previously examined and these findings await final evaluation.
+
+[Methods and results](docs/adaptive_uncertainty.md) · [Calibration](reports/adaptive_calibration.csv) · [Validation intervals](reports/adaptive_validation_intervals.csv) · [Metrics](reports/adaptive_interval_metrics.csv) · [Forecast chart](reports/figures/adaptive_interval_forecasts.png)
 
 ## Data
 - Source: UCL PatientFlow synthetic dataset (https://github.com/UCL-CORU/patientflow)
@@ -65,6 +69,7 @@ Run these commands from the project root with the virtual environment active.
     python scripts/train_hourly_models.py
     python scripts/tune_hourly_models.py
     python scripts/forecast_specialty.py
+    python scripts/uncertainty_adaptive.py
 
 The uncertainty script prints coverage and writes a CSV and a PNG under `reports/`. It estimates the Poisson rate on training days and evaluates the same intervals on validation and test days.
 
@@ -77,3 +82,5 @@ Run the training script after feature engineering. It reads the first 5,136 hour
 The tuning script uses only March–August for ranking. It then reads September to compare the selected ML candidate against the matched baseline. It writes four CSVs and two charts separately from the initial experiments.
 
 The specialty script reads the raw inpatient arrivals and reuses the hourly timeline. It checks the daily and hourly totals and writes four CSVs and three charts. The forecasts use training data and completed observations available at each forecast time.
+
+The adaptive uncertainty script reuses specialty aggregation, calibrates on June–August forecasts and evaluates September only. It writes three CSVs and four charts separately from the original daily uncertainty report.
