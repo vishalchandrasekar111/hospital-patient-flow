@@ -3,7 +3,20 @@
 Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
 
 ## Status
-Phase 13 is complete. The project includes daily and hourly forecasts for totals and specialties, hourly ML comparisons, prediction intervals and simulated hourly surge detection.
+Phase 14 is complete. The local Streamlit dashboard integrates daily and hourly forecasts, specialty allocations, uncertainty estimates, simulated surge detection and model comparisons.
+
+## Launch the dashboard (Windows CMD)
+
+Use Python 3.10 and place the UCL synthetic inpatient file at `data\raw\inpatient_arrivals.csv`. The dashboard reads the existing reports in `reports\`. For the current project environment, run the following commands.
+
+```bat
+cd /d C:\Projects\hospital-patient-flow
+call .venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502
+```
+
+Open [the local dashboard](http://127.0.0.1:8502) in a browser. Stop the server with Ctrl+C. For a fresh checkout, create the environment first with `py -3.10 -m venv .venv`. See the [dashboard guide](docs/dashboard.md) for page details, testing and recovery instructions.
 
 Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses information available through the previous day. The seven-day moving average achieved the lowest validation mean absolute error (4.586 arrivals per day). The training mean of 42.01 arrivals per day serves as the simple reference and Poisson baseline.
 
