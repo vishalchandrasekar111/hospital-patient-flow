@@ -1,9 +1,26 @@
 # Hospital Patient-Flow Forecasting
 
-Machine Learning project on hospital patient-flow forecasting, unexpected surge investigation and uncertainty-aware predictions.
+This project forecasts synthetic inpatient arrivals by day, hour and specialty. It estimates prediction intervals and detects unusually high counts after an hour closes. The six-page Streamlit dashboard supports local research and simulated surge experiments.
 
-## Status
-Phase 14 is complete. The local Streamlit dashboard integrates daily and hourly forecasts, specialty allocations, uncertainty estimates, simulated surge detection and model comparisons.
+## Final evaluation
+
+The October–December 2031 evaluation covered **3,665 arrivals across 92 days and 2,208 hours**. The selected hour-of-day mean had lower MAE than the matched LightGBM challenger, which had slightly lower RMSE. The daily training mean narrowly beat the seven-day moving average on test MAE. The daily top-down alternative improved pooled specialty MAE over the selected specialty means. The protocol preserved all selections.
+
+| Total forecast | MAE | RMSE | WAPE |
+| --- | ---: | ---: | ---: |
+| Daily seven-day mean | 5.2562 | 6.6240 | 13.19% |
+| Daily training mean | 5.2517 | 6.6014 | 13.18% |
+| Hourly clock-hour mean | 1.0215 | 1.3117 | 61.54% |
+| Hourly matched mean | 1.0231 | 1.3129 | 61.64% |
+| Hourly LightGBM | 1.0253 | 1.3106 | 61.77% |
+
+The adaptive 95% intervals covered 94.57% of days and 98.69% of hours. The Poisson detector caught 158 of 240 simulated events. The 29 alerts on unmodified test hours have no verified clinical labels.
+
+[Project report](docs/project_report.md) · [Frozen protocol](docs/evaluation_protocol.md) · [Final evaluation](docs/final_evaluation.md) · [Deployment preparation](docs/deployment.md)
+
+![Final hourly comparison in the Streamlit dashboard](docs/screenshots/final-test.jpg)
+
+[Overview](docs/screenshots/overview.jpg) · [Forecast intervals](docs/screenshots/forecast.jpg)
 
 ## Launch the dashboard (Windows CMD)
 
@@ -22,7 +39,7 @@ Daily forecasts use a rolling one-day-ahead horizon. Each prediction uses inform
 
 [Findings and interpretation](docs/eda_findings.md) · [Daily baseline results](reports/baseline_daily_results.csv) · [Prediction interval results](reports/uncertainty_daily_results.csv) · [Chart](reports/figures/daily_prediction_intervals.png)
 
-Hourly forecasts use a rolling one-hour-ahead horizon. The training hour-of-day mean had the lowest validation MAE (0.996 arrivals per hour) over all 720 September hours. It is the benchmark for future hourly models. The hourly test period is reserved for final evaluation.
+Hourly forecasts use a rolling one-hour-ahead horizon. The training hour-of-day mean had the lowest validation MAE (0.996 arrivals per hour) over all 720 September hours. It is the benchmark for future hourly models.
 
 [Hourly baseline results](reports/baseline_hourly_results.csv) · [Training pattern](reports/figures/hourly_training_pattern.png) · [Validation MAE](reports/figures/hourly_validation_mae.png)
 
@@ -34,15 +51,15 @@ Linear regression with all 20 features led the initial comparison with validatio
 
 [Experiment guide](docs/hourly_ml.md) · [Results](reports/hourly_ml_results.csv) · [Validation predictions](reports/hourly_validation_predictions.csv) · [Comparison](reports/figures/hourly_ml_comparison.png) · [Feature ablation](reports/figures/hourly_feature_ablation.png) · [Forecasts](reports/figures/hourly_validation_forecasts.png)
 
-**Selected hourly model — hour-of-day mean.** LightGBM led three internal folds by 0.083% in mean MAE. On September's previously examined validation data, the matched hour-of-day mean had lower MAE (0.997960 versus 0.999818) and lower RMSE. The fixed LightGBM challenger is retained for final evaluation.
+**Selected hourly model — hour-of-day mean.** LightGBM led three internal folds by 0.083% in mean MAE. On September's previously examined validation data, the matched hour-of-day mean had lower MAE (0.997960 versus 0.999818) and lower RMSE. The small difference and comparable stability favored a simple table of 24 averages.
 
 [Selection rationale](docs/hourly_ml.md#phase-10b-expanding-window-selection) · [Configurations](reports/hourly_cv_configs.csv) · [Fold results](reports/hourly_cv_folds.csv) · [Ranking](reports/hourly_cv_summary.csv) · [September comparison](reports/hourly_selected_validation.csv) · [Stability chart](reports/figures/hourly_cv_stability.png)
 
-**Specialty forecasts.** The daily training mean per specialty and the hourly allocation of the hour-of-day total by training shares led pooled September MAE at 2.242826 and 0.370433 arrivals per specialty per period, respectively. Both retain the `unknown` category. The hourly and specialty test periods remain reserved for final evaluation.
+**Specialty forecasts.** The daily training mean per specialty and the hourly allocation of the hour-of-day total by training shares led pooled September MAE at 2.242826 and 0.370433 arrivals per specialty per period, respectively. Both retain the `unknown` category.
 
 [Specialty methods and findings](docs/specialty_forecasting.md) · [Metrics](reports/specialty_metrics.csv) · [September predictions](reports/specialty_validation_predictions.csv) · [Reconciliation](reports/specialty_reconciliation.csv)
 
-**Uncertainty.** Adaptive Poisson intervals achieved the lowest September mean interval scores for hourly totals and pooled specialties at all three levels. The fixed daily Poisson reference remains competitive. High coverage in sparse groups often reflects frequent zero counts. September was previously examined and these findings await final evaluation.
+**Uncertainty.** Adaptive Poisson intervals achieved the lowest September mean interval scores for hourly totals and pooled specialties at all three levels. The fixed daily Poisson reference remains competitive. High coverage in sparse groups often reflects frequent zero counts.
 
 [Methods and results](docs/adaptive_uncertainty.md) · [Calibration](reports/adaptive_calibration.csv) · [Validation intervals](reports/adaptive_validation_intervals.csv) · [Metrics](reports/adaptive_interval_metrics.csv) · [Forecast chart](reports/figures/adaptive_interval_forecasts.png)
 
@@ -66,7 +83,7 @@ Linear regression with all 20 features led the initial comparison with validatio
 ## Known limitations
 - No ward capacity or occupancy data, so ward-level shortage prediction is out of scope.
 - The 306 days cover less than a year. The short validation period limits confidence in model rankings.
-- The test set has already been examined for daily baselines and prediction intervals. Future model selection and interval tuning use validation data.
+- Daily test baselines and fixed intervals were examined before Phase 15. Full-period EDA included test months, and September was used repeatedly. The final evaluation used frozen choices.
 - Surge detection will use explicitly labelled simulations. Clinical reliability and real-world operational performance remain unvalidated.
 - UCL PatientFlow already provides probabilistic bed-demand forecasting, so no novelty is claimed.
 
@@ -88,6 +105,8 @@ Run these commands from the project root with the virtual environment active.
     python scripts/forecast_specialty.py
     python scripts/uncertainty_adaptive.py
     python scripts/surge_detection.py
+    python -m scripts.final_evaluation
+    python -m unittest discover -s tests -v
 
 The uncertainty script prints coverage and writes a CSV and a PNG under `reports/`. It estimates the Poisson rate on training days and evaluates the same intervals on validation and test days.
 
@@ -104,3 +123,5 @@ The specialty script reads the raw inpatient arrivals and reuses the hourly time
 The adaptive uncertainty script reuses specialty aggregation, calibrates on June–August forecasts and evaluates September only. It writes three CSVs and four charts separately from the original daily uncertainty report.
 
 The surge script creates separate simulated copies in Git-ignored `data/simulated/`, writes eight CSV reports and generates three charts. It calibrates thresholds on June–August forecasts before evaluating September. Alerts describe completed hours.
+
+The final run writes eight CSV reports and three local files under `data/final/`. In the dashboard choose **Model Performance → Final test** to compare forecasts, intervals and simulated detection. See the [reproduction instructions](docs/final_evaluation.md#reproduction) for the exact source revision and checksum.

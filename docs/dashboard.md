@@ -1,6 +1,6 @@
 # Patient Flow research dashboard
 
-The local Streamlit application presents synthetic inpatient counts for training in March–August 2031 and validation in September. Dates are fictional. September has already been examined during development. The dashboard excludes October–December outcomes and does not run final test evaluation.
+The local Streamlit application presents synthetic inpatient counts for training in March–August 2031 and validation in September. Dates are fictional. September has already been examined during development. Model Performance includes a separate final test view for October–December. The application reads saved scores without running the evaluation.
 
 ## Installation and launch
 
@@ -38,6 +38,10 @@ Open [http://127.0.0.1:8502](http://127.0.0.1:8502). The configuration binds to 
 
 Hover over chart marks for values. Use the legend to hide or show series. The dashboard separates observed counts, expected counts and simulated additions. Changing the controls reruns the selected page with cached data.
 
+Choose **Model Performance → Final test** to filter forecasts by month, horizon and series, inspect interval coverage and scores, or compare simulated detectors. Unmodified alert frequencies have a separate table. The other pages retain their validation scope.
+
+![Final hourly forecast comparison](screenshots/final-test.jpg)
+
 ## Architecture and sources
 
 - `app.py` handles navigation, the research notice, styling and user-facing errors. `.streamlit/config.toml` defines the navy and teal theme and local server settings.
@@ -58,7 +62,7 @@ git diff --check
 
 The tests exercise all six pages, navigation, forecast horizons, interval levels, specialty filters, detector and event combinations, empty selections, missing files and the September boundary. They compare dashboard values with CSV reports, recompute Poisson bounds and check specialty sums and detector timing.
 
-If a file is missing, the page identifies its path. Restore the original synthetic dataset or the named report from the approved project revision, then refresh the page. The app requires no model artifacts or saved simulation copies. No external service is needed.
+If a file is missing, the page identifies its path. Restore the original synthetic dataset or the named report from the approved project revision, then refresh the page. When the raw dataset is absent, select **Use saved training aggregates instead of the local dataset** on Overview. This uses the 24 training totals in `final_training_profile.csv`, the specialty summary and validation counts. The app requires no model artifacts or saved simulation copies. No external service is needed.
 
 ## Interpretation limits
 

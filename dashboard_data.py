@@ -46,10 +46,17 @@ def historical_counts(path, modified_ns):
         raise ValueError("Unexpected validation dates")
     index = pd.date_range("2031-03-01", periods=4416, freq="h")
     hourly = train.arrival_datetime.dt.floor("h").value_counts().reindex(index, fill_value=0)
-    return hourly, train.specialty.value_counts(), len(valid)
+    return hourly.groupby(hourly.index.hour).mean(), train.specialty.value_counts(), len(valid)
 
 
 def history():
+    if not RAW.exists() and st.checkbox("Use saved training aggregates instead of the local dataset"):
+        profile = report("final_training_profile").set_index("hour")
+        specialties = report("specialty_training_summary").set_index("specialty").arrivals
+        if len(profile) != 24 or profile.arrivals.sum() != specialties.sum():
+            raise ValueError("Inconsistent training aggregates.")
+        validation = intervals("daily", "total", 90)
+        return profile.arrivals / profile.days, specialties, validation.actual.sum()
     return historical_counts(RAW, RAW.stat().st_mtime_ns)
 
 

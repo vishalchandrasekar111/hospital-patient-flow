@@ -1,0 +1,5 @@
+method,alerts,alerts_per_day
+Poisson bound,29,0.31521739130434784
+Poisson tail,29,0.31521739130434784
+Residual,48,0.5217391304347826
+CUSUM,35,0.3804347826086957

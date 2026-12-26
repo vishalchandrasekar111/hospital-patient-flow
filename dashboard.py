@@ -90,13 +90,13 @@ def interval_chart(data, nominal, reference=None):
 
 
 def overview():
-    train, specialties, validation_count = history()
+    means, specialties, validation_count = history()
     daily = intervals("daily", "total", 90)
     hourly = intervals("hourly", "total", 90)
     st.caption("Historical observations · March–September 2031")
-    cards(("Training arrivals", f"{train.sum():,}"), ("September arrivals", f"{validation_count:,}"),
-          ("Training daily mean", f"{train.resample('D').sum().mean():.2f}"),
-          ("Training hourly mean", f"{train.mean():.2f}"))
+    cards(("Training arrivals", f"{specialties.sum():,}"), ("September arrivals", f"{validation_count:,}"),
+          ("Training daily mean", f"{means.sum():.2f}"),
+          ("Training hourly mean", f"{means.mean():.2f}"))
     st.subheader("Expected arrivals")
     left, right = st.columns(2)
     with left:
@@ -108,7 +108,6 @@ def overview():
     st.subheader("Training demand")
     left, right = st.columns(2)
     with left:
-        means = train.groupby(train.index.hour).mean()
         fig = bars(means.index, means, "Mean arrivals")
         fig.update_xaxes(dtick=3, tickformat="02d")
         chart(fig, 300, "Mean arrivals by hour")
@@ -310,9 +309,71 @@ def surge():
                f"Unmodified September had {data.original_alert.sum()} alerts with no verified surge labels.")
 
 
+def final_test():
+    st.caption("October–December 2031 · Final test · Synthetic observations")
+    st.info("Daily total errors and fixed intervals were previously examined. Hourly and specialty scores are new. "
+            "The full-period exploratory analysis included these months. September was used repeatedly for validation.")
+    view = st.radio("Final evaluation", ["Forecasts", "Intervals", "Simulated surges"], horizontal=True)
+    if view == "Forecasts":
+        data = report("final_forecast_metrics")
+        a, b, c = st.columns(3)
+        with a:
+            period = horizon()
+        with b:
+            month = st.selectbox("Test period", data.month.unique(), format_func=str.capitalize)
+        with c:
+            series = st.selectbox("Series", ["total", "specialties_pooled", *report("specialty_training_summary").specialty],
+                                  format_func=lambda x: x.replace("_", " ").capitalize())
+        rows = data.loc[(data.period == period) & (data.month == month) & (data.series == series)]
+        names = {**METHODS, "moving_avg_7": "Seven-day mean", "train_mean": "Training mean",
+                 "specialty_mean": "Specialty mean", "hour_of_day_matched": "Hour of day · matched",
+                 "lightgbm": "LightGBM · matched"}
+        rows = rows.replace({"method": names})
+        chart(bars(rows.method, rows.mae, "MAE"), height=270, unit="MAE")
+        table(rows[["method", "n", "arrivals", "mae", "rmse", "wape"]].round(6), ["wape"])
+        st.caption("The matched comparison uses 4,248 training hours. The selected hourly mean uses all 4,416. "
+                   "Pooled errors average specialty-period pairs. Each daily forecast uses only completed days.")
+    elif view == "Intervals":
+        data = report("final_interval_metrics")
+        a, b, c = st.columns(3)
+        with a:
+            period = horizon()
+        with b:
+            nominal = level()
+        with c:
+            series = st.selectbox("Series", ["total", "specialties_pooled", *report("specialty_training_summary").specialty],
+                                  format_func=lambda x: x.replace("_", " ").capitalize())
+        rows = data.loc[(data.period == period) & (data.series == series) & (data.level_pct == nominal)]
+        rows = rows.replace({"method": METHODS})
+        chart(bars(rows.method, rows.coverage_pct, "Coverage").add_hline(
+            y=nominal, line_dash="dot", line_color=GOLD, annotation_text="Nominal"),
+            height=270, unit="Coverage (%)")
+        table(rows.drop(columns=["period", "series"]).round(3))
+        st.caption("Coverage uses inclusive bounds. Gap is observed minus nominal coverage in percentage points. "
+                   "Pooled coverage counts individual specialty intervals. Sparse counts can produce high coverage even when positive counts are missed.")
+    else:
+        st.subheader("Simulated test events")
+        st.caption("Averages across 20 scenarios. Alerts follow hour close. Delay is measured in hours for detected events only.")
+        scores = report("final_surge_summary")
+        fig = go.Figure()
+        for metric in ["precision", "recall", "f1", "event_rate"]:
+            fig.add_bar(x=scores.method, y=scores[metric + "_mean"], name=metric.replace("_", " ").title(),
+                        error_y=dict(type="data", array=scores[metric + "_std"]))
+        fig.update_layout(barmode="group")
+        chart(fig, unit="Rate")
+        table(scores[["method", "precision_mean", "recall_mean", "f1_mean", "event_rate_mean",
+                      "delay_hours_mean", "false_alerts_per_day_mean"]].round(4))
+        st.subheader("Unmodified observations")
+        st.caption("These alerts have no verified surge labels. The two Poisson rules produce the same alerts.")
+        table(report("final_surge_unmodified").round(4))
+
+
 def performance():
+    section = st.radio("Compare", ["Initial ML", "Cross-validation", "Specialties", "Surge detection", "Final test"], horizontal=True)
+    if section == "Final test":
+        final_test()
+        return
     st.caption("Research comparisons · September validation and June–August expanding folds")
-    section = st.radio("Compare", ["Initial ML", "Cross-validation", "Specialties", "Surge detection"], horizontal=True)
     if section == "Initial ML":
         data = report("hourly_ml_results")
         models = data.loc[data.group != "reference"]

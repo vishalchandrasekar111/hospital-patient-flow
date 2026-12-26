@@ -53,8 +53,8 @@ with st.sidebar:
     page = st.radio("Navigation", list(PAGES), label_visibility="collapsed")
     st.divider()
     st.caption("Synthetic inpatient arrivals · 2031")
-    st.caption("March–August training\n\nSeptember validation")
-    st.caption("Local research only. Dates are fictional.")
+    st.caption("March–August training\n\nSeptember validation\n\nOctober–December final test")
+    st.caption("Research only. Dates are fictional.")
 
 st.markdown('<div class="eyebrow">SYNTHETIC RESEARCH DATA &nbsp; / &nbsp; 2031</div>',
             unsafe_allow_html=True)
